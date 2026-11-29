@@ -45,13 +45,13 @@ const adminStaff: AdminMember[] = [
   {
     id: "SIS-ADM-002",
     name: "Sharmin Akter Eva",
-    role: "Vice-Principal & Academic Head",
+    role: "Vice Principal & Academic Head",
     department: "Academic Leadership",
     email: "sharmin.eva@spectrumintlschool.com",
     qualifications: "MA in English Literature, British Council Teacher Trainer",
     experience: "12+ Years in International Curriculum Leadership & Faculty Governance",
     bio: "Directs faculty coordination, academic timetabling, British Council exam compliance, and pastoral administration.",
-    image: ASSETS.people.faculty,
+    image: ASSETS.people.vicePrincipal,
   },
   {
     id: "SIS-ADM-003",
@@ -382,7 +382,11 @@ export default function AdminTeamPage() {
                   width={290}
                   height={440}
                   radius={22}
-                  className="shadow-2xl group-hover:ring-2 group-hover:ring-[#92278F]/70 transition-all"
+                  className={
+                    staff.image === ASSETS.people.vicePrincipal
+                      ? "shadow-2xl vice-principal-portrait-card group-hover:ring-2 group-hover:ring-[#92278F]/70 transition-all"
+                      : "shadow-2xl group-hover:ring-2 group-hover:ring-[#92278F]/70 transition-all"
+                  }
                 />
                 <div className="mt-2 text-center">
                   <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-purple-300 group-hover:underline">

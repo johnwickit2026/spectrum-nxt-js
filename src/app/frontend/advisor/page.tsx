@@ -13,7 +13,7 @@ const advisors = [
     name: "Sharmin Akter Eva",
     role: "Vice Principal & Academic Head",
     bio: "Guiding pedagogical benchmarks, Cambridge curriculum alignment, continuous teacher training, and academic quality assurance.",
-    image: ASSETS.people.faculty,
+    image: ASSETS.people.vicePrincipal,
   },
   {
     name: "Shaykh Mahmudul Hasan",
@@ -75,7 +75,7 @@ export default function AdvisorPage() {
                 width={320}
                 height={460}
                 radius={24}
-                className="shadow-2xl"
+                className={adv.image === ASSETS.people.vicePrincipal ? "shadow-2xl vice-principal-portrait-card" : "shadow-2xl"}
               />
             ))}
           </div>

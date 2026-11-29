@@ -46,6 +46,7 @@ export const ASSETS = {
   },
   people: {
     founderCeo: "/images/CEO SIR NEW - Copy.png",
+    vicePrincipal: "/images/Sharmin Akter Eva.png",
     faculty: "/assets/IMG_2461.JPG.jpeg",
     teachersStaff: "/assets/IMG_9917.JPG.jpeg",
     studentsUniform: "/assets/IMG_2516.JPG.jpeg",

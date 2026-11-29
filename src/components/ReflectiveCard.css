@@ -93,6 +93,36 @@
   display: block;
 }
 
+.reflective-card.ceo-portrait-card .reflective-card__avatar {
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.reflective-card.ceo-portrait-card .reflective-card__avatar-img {
+  object-fit: contain;
+}
+
+.reflective-card.vice-principal-portrait-card .reflective-card__avatar {
+  overflow: hidden;
+  border: 1px solid var(--rc-rim);
+  background: #eceaf0;
+}
+
+.reflective-card.vice-principal-portrait-card .reflective-card__avatar-img {
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.ceo-portrait-frame {
+  overflow: visible;
+}
+
+.ceo-portrait-image {
+  object-fit: contain;
+}
+
 .reflective-card__identity {
   margin-top: auto;
 }

@@ -639,7 +639,7 @@ export default function HomePage() {
                   width={290}
                   height={440}
                   radius={24}
-                  className="shadow-2xl"
+                  className="shadow-2xl ceo-portrait-card"
                 />
               </div>
 

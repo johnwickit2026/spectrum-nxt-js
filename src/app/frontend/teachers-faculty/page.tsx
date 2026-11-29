@@ -53,7 +53,7 @@ export default function TeachersFacultyPage() {
                 statusColor="#22c55e"
                 idLabel="Faculty Leadership ID"
                 idValue="SIS-LEAD-001"
-                avatar={ASSETS.people.faculty}
+                avatar={ASSETS.people.vicePrincipal}
                 theme="dark"
                 metalness={0.95}
                 roughness={0.25}
@@ -63,7 +63,7 @@ export default function TeachersFacultyPage() {
                 width={320}
                 height={460}
                 radius={24}
-                className="shadow-2xl"
+                className="shadow-2xl vice-principal-portrait-card"
               />
             </div>
           </div>
@@ -91,14 +91,14 @@ export default function TeachersFacultyPage() {
                 statusColor="#22c55e"
                 idLabel="Faculty Credential"
                 idValue="SIS-FAC-001"
-                avatar={ASSETS.people.faculty}
+                avatar={ASSETS.people.vicePrincipal}
                 theme="dark"
                 metalness={0.9}
                 roughness={0.3}
                 width={300}
                 height={450}
                 radius={22}
-                className="shadow-xl"
+                className="shadow-xl vice-principal-portrait-card"
               />
 
               <ReflectiveCard

@@ -19,7 +19,7 @@ const committeeMembers = [
     name: "Sharmin Akter Eva",
     role: "Vice Principal & Academic Head",
     bio: "Academic head overseeing curriculum implementation, teaching standards, Cambridge program benchmarks, and student mentorship.",
-    image: ASSETS.people.faculty,
+    image: ASSETS.people.vicePrincipal,
   },
   {
     name: "Shah Alamgir",
@@ -93,7 +93,13 @@ export default function ManagementPage() {
                 width={320}
                 height={460}
                 radius={24}
-                className="shadow-2xl"
+                className={
+                  member.image === ASSETS.people.founderCeo
+                    ? "shadow-2xl ceo-portrait-card"
+                    : member.image === ASSETS.people.vicePrincipal
+                      ? "shadow-2xl vice-principal-portrait-card"
+                      : "shadow-2xl"
+                }
               />
             ))}
           </div>

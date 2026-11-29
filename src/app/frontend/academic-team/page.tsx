@@ -47,7 +47,7 @@ const academicTeamData: Teacher[] = [
     qualifications: "MA in English Literature, Cambridge & Edexcel Educational Leadership Diploma",
     experience: "12+ Years in British Curriculum Administration & Teacher Training",
     bio: "Oversees instructional standards, Cambridge international curriculum alignment, faculty development, and pastoral care across all campuses.",
-    image: ASSETS.people.faculty 
+    image: ASSETS.people.vicePrincipal
   },
   { 
     id: "SIS-FAC-002",
@@ -451,7 +451,11 @@ export default function AcademicTeamPage() {
                     width={290}
                     height={440}
                     radius={22}
-                    className="shadow-2xl group-hover:ring-2 group-hover:ring-[#BF5700]/70 transition-all"
+                    className={
+                      teacher.image === ASSETS.people.vicePrincipal
+                        ? "shadow-2xl vice-principal-portrait-card group-hover:ring-2 group-hover:ring-[#BF5700]/70 transition-all"
+                        : "shadow-2xl group-hover:ring-2 group-hover:ring-[#BF5700]/70 transition-all"
+                    }
                   />
                   <div className="mt-2 text-center">
                     <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-orange-300 group-hover:underline">

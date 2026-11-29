@@ -319,10 +319,20 @@ const parseColor = value => {
 const compile = (gl, type, source) => {
   const shader = gl.createShader(type);
   if (!shader) return null;
+  if (gl.isContextLost()) {
+    gl.deleteShader(shader);
+    return null;
+  }
   gl.shaderSource(shader, source);
   gl.compileShader(shader);
   if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
-    console.error(gl.getShaderInfoLog(shader));
+    if (!gl.isContextLost()) {
+      const shaderName = type === gl.VERTEX_SHADER ? 'vertex' : 'fragment';
+      const details = gl.getShaderInfoLog(shader);
+      console.warn(
+        `ReflectiveCard WebGL ${shaderName} shader compilation failed; using the standard card rendering.${details ? ` ${details}` : ' No diagnostic was provided by the browser.'}`
+      );
+    }
     gl.deleteShader(shader);
     return null;
   }
@@ -331,11 +341,16 @@ const compile = (gl, type, source) => {
 
 const link = (gl, fragmentSource) => {
   const vertex = compile(gl, gl.VERTEX_SHADER, VERTEX);
+  if (!vertex) return null;
   const fragment = compile(gl, gl.FRAGMENT_SHADER, fragmentSource);
-  const program = vertex && fragment ? gl.createProgram() : null;
-  if (!vertex || !fragment || !program) {
-    if (vertex) gl.deleteShader(vertex);
-    if (fragment) gl.deleteShader(fragment);
+  if (!fragment) {
+    gl.deleteShader(vertex);
+    return null;
+  }
+  const program = gl.createProgram();
+  if (!program) {
+    gl.deleteShader(vertex);
+    gl.deleteShader(fragment);
     return null;
   }
   gl.attachShader(program, vertex);
@@ -345,7 +360,10 @@ const link = (gl, fragmentSource) => {
   gl.deleteShader(vertex);
   gl.deleteShader(fragment);
   if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
-    console.error(gl.getProgramInfoLog(program));
+    const details = gl.getProgramInfoLog(program);
+    console.warn(
+      `ReflectiveCard WebGL program linking failed; using the standard card rendering.${details ? ` ${details}` : ' No diagnostic was provided by the browser.'}`
+    );
     gl.deleteProgram(program);
     return null;
   }
@@ -381,14 +399,21 @@ const createRenderer = canvas => {
     stencil: false,
     powerPreference: 'default'
   });
-  if (!gl) return null;
+  if (!gl || gl.isContextLost()) return null;
+
   const captureProgram = link(gl, CAPTURE);
+  if (!captureProgram) return null;
+
   const blurProgram = link(gl, BLUR);
+  if (!blurProgram) {
+    gl.deleteProgram(captureProgram.program);
+    return null;
+  }
+
   const plateProgram = link(gl, PLATE);
-  if (!captureProgram || !blurProgram || !plateProgram) {
-    for (const item of [captureProgram, blurProgram, plateProgram]) {
-      if (item) gl.deleteProgram(item.program);
-    }
+  if (!plateProgram) {
+    gl.deleteProgram(captureProgram.program);
+    gl.deleteProgram(blurProgram.program);
     return null;
   }
 
