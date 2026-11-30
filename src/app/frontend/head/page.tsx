@@ -27,7 +27,7 @@ export default function AcademicHeadPage() {
             <div className="md:col-span-5 bg-[#FBF1E3] rounded-2xl p-6 border border-[#EBE8E2] text-center space-y-4">
               <div className="relative w-48 h-48 mx-auto rounded-2xl overflow-hidden shadow-lg border-4 border-white bg-white">
                 <Image
-                  src={ASSETS.people.vicePrincipal}
+                  src={ASSETS.staff.sharminAkterEva}
                   alt="Sharmin Akter Eva, Vice Principal & Academic Head"
                   fill
                   className="object-cover object-[center_18%]"

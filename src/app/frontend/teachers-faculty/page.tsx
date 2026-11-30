@@ -53,7 +53,7 @@ export default function TeachersFacultyPage() {
                 statusColor="#22c55e"
                 idLabel="Faculty Leadership ID"
                 idValue="SIS-LEAD-001"
-                avatar={ASSETS.people.vicePrincipal}
+                avatar={ASSETS.staff.sharminAkterEva}
                 theme="dark"
                 metalness={0.95}
                 roughness={0.25}
@@ -91,7 +91,7 @@ export default function TeachersFacultyPage() {
                 statusColor="#22c55e"
                 idLabel="Faculty Credential"
                 idValue="SIS-FAC-001"
-                avatar={ASSETS.people.vicePrincipal}
+                avatar={ASSETS.staff.sharminAkterEva}
                 theme="dark"
                 metalness={0.9}
                 roughness={0.3}
@@ -109,7 +109,7 @@ export default function TeachersFacultyPage() {
                 statusColor="#8AB326"
                 idLabel="Faculty Credential"
                 idValue="SIS-FAC-004"
-                avatar={ASSETS.people.founderCeo}
+                avatar={ASSETS.staff.shaykhMahmudulHasan}
                 theme="dark"
                 metalness={0.9}
                 roughness={0.3}
@@ -127,7 +127,7 @@ export default function TeachersFacultyPage() {
                 statusColor="#BF5700"
                 idLabel="Faculty Credential"
                 idValue="SIS-FAC-006"
-                avatar={ASSETS.people.faculty}
+                avatar={ASSETS.staff.sumaiyaBintaShahid}
                 theme="dark"
                 metalness={0.9}
                 roughness={0.3}

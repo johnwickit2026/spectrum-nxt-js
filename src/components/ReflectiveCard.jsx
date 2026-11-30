@@ -1053,11 +1053,18 @@ const ReflectiveCard = ({
                   )}
                 </div>
               )}
-              {avatar && (
-                <div className="reflective-card__avatar">
-                  <img src={avatar} alt={name || 'Avatar'} className="reflective-card__avatar-img" />
-                </div>
-              )}
+              <div className="reflective-card__avatar">
+                <img
+                  src={avatar || '/images/man-icon.svg'}
+                  alt={name || 'Avatar'}
+                  className="reflective-card__avatar-img"
+                  onError={(e) => {
+                    if (!e.currentTarget.src.endsWith('/images/man-icon.svg')) {
+                      e.currentTarget.src = '/images/man-icon.svg';
+                    }
+                  }}
+                />
+              </div>
               <div className="reflective-card__identity">
                 {name && <h3 className="reflective-card__name">{name}</h3>}
                 {role && <p className="reflective-card__role">{role}</p>}

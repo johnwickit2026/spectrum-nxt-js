@@ -13,37 +13,37 @@ const committeeMembers = [
     name: "Nur Ahammed Khokan",
     role: "Founder & CEO",
     bio: "Founding visionary driving institutional growth, holistic educational standards, and progressive academic governance for SIS.",
-    image: ASSETS.people.founderCeo,
+    image: ASSETS.staff.nurAhammedKhokan,
   },
   {
     name: "Sharmin Akter Eva",
     role: "Vice Principal & Academic Head",
     bio: "Academic head overseeing curriculum implementation, teaching standards, Cambridge program benchmarks, and student mentorship.",
-    image: ASSETS.people.vicePrincipal,
+    image: ASSETS.staff.sharminAkterEva,
   },
   {
     name: "Shah Alamgir",
     role: "Director of Finance",
     bio: "Directing financial planning, fiscal management, institutional resources, and long-term infrastructure investments.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.shahAlamgir,
   },
   {
     name: "Tanbir Md. Ali Foysal",
     role: "Head of Admin",
     bio: "Leading campus operations, administrative services, institutional coordination, and regulatory compliance.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.tanbirFoysal,
   },
   {
     name: "Md. Ayub",
     role: "Head of Business Development",
     bio: "Managing institutional partnerships, strategic outreach, and community engagement for Spectrum International School.",
-    image: ASSETS.people.founderCeo,
+    image: ASSETS.staff.mdAyub,
   },
   {
     name: "Fakhrul Hossain Aman",
     role: "Senior Executive Officer (Admission and Admin Coordinator)",
     bio: "Coordinating student enrollment, parent admissions guidance, and institutional administration workflows.",
-    image: ASSETS.people.faculty,
+    image: ASSETS.staff.fakhrulHossainAman,
   },
 ];
 
@@ -96,7 +96,7 @@ export default function ManagementPage() {
                 className={
                   member.image === ASSETS.people.founderCeo
                     ? "shadow-2xl ceo-portrait-card"
-                    : member.image === ASSETS.people.vicePrincipal
+                    : member.image === ASSETS.staff.sharminAkterEva || member.image === ASSETS.people.vicePrincipal
                       ? "shadow-2xl vice-principal-portrait-card"
                       : "shadow-2xl"
                 }

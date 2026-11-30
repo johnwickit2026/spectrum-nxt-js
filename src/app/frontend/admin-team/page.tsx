@@ -40,7 +40,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "M.Sc, Cambridge Leadership Accredited",
     experience: "15+ Years in Educational Governance & Strategic Institutional Development",
     bio: "Founding visionary responsible for institutional expansion, Pearson & Cambridge certification benchmarks, and holistic Cambridge-Islamic education.",
-    image: ASSETS.people.founderCeo,
+    image: ASSETS.staff.nurAhammedKhokan,
   },
   {
     id: "SIS-ADM-002",
@@ -51,7 +51,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "MA in English Literature, British Council Teacher Trainer",
     experience: "12+ Years in International Curriculum Leadership & Faculty Governance",
     bio: "Directs faculty coordination, academic timetabling, British Council exam compliance, and pastoral administration.",
-    image: ASSETS.people.vicePrincipal,
+    image: ASSETS.staff.sharminAkterEva,
   },
   {
     id: "SIS-ADM-003",
@@ -62,7 +62,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "M.Com, Certified Management Accountant",
     experience: "14+ Years in Institutional Budgeting, Auditing & Financial Systems",
     bio: "Directs financial governance, parent payment gateways, infrastructure investment planning, and fiscal compliance.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.shahAlamgir,
   },
   {
     id: "SIS-ADM-004",
@@ -73,7 +73,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "MBA in Human Resource Management & Organizational Operations",
     experience: "10+ Years in Campus Operations, Logistics & Staff Administration",
     bio: "Oversees day-to-day campus facilities, vendor coordination, licensing, regulatory compliance, and administrative staff workflows.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.tanbirFoysal,
   },
   {
     id: "SIS-ADM-005",
@@ -84,7 +84,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "MBA in Strategic Marketing",
     experience: "11+ Years in Educational Branding, Corporate Partnerships & Outreach",
     bio: "Leads inter-institutional collaborations, campus expansion initiatives, and strategic admissions outreach.",
-    image: ASSETS.people.founderCeo,
+    image: ASSETS.staff.mdAyub,
   },
   {
     id: "SIS-ADM-006",
@@ -95,7 +95,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "BBA, Professional Diploma in Customer Relationship Management",
     experience: "8+ Years in International School Admissions & Parent Relations",
     bio: "Coordinates student enrollment interviews, parent inquiries, campus tours, and admission registry records.",
-    image: ASSETS.people.faculty,
+    image: ASSETS.staff.fakhrulHossainAman,
   },
   {
     id: "SIS-ADM-007",
@@ -106,7 +106,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "B.Sc in Engineering Management",
     experience: "6+ Years in Operations Supervision & Facilities Readiness",
     bio: "Supervises classroom maintenance, HVAC, electrical safety, and daily student transit logistics.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.gmArafatUddin,
   },
   {
     id: "SIS-ADM-008",
@@ -117,7 +117,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "B.Com, Diploma in Inventory Management",
     experience: "7+ Years in Procurement & Supply Chain Operations",
     bio: "Manages instructional inventory, stationery procurement, and laboratory material distribution.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.mdHadaitullah,
   },
   {
     id: "SIS-ADM-009",
@@ -128,7 +128,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "BBA in Operations Management",
     experience: "6+ Years in Campus Facilities Management",
     bio: "Ensures safety compliance, campus sanitary standards, and coordinated event logistical readiness.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.mdSamirUddin,
   },
   {
     id: "SIS-ADM-010",
@@ -139,7 +139,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "B.Sc in Computer Science & Networking, CCNA Certified",
     experience: "8+ Years in Gigabit Campus Networking & Server Administration",
     bio: "Administers fiber internet infrastructure, student portal databases, classroom smartboards, and cybersecurity protocols.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.mohammedSaifulAbedin,
   },
   {
     id: "SIS-ADM-011",
@@ -150,7 +150,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "B.Sc in Information Technology",
     experience: "5+ Years in Hardware Troubleshooting & Digital Record Keeping",
     bio: "Supports teacher IT helpdesks, administrative document indexing, and digital communication broadcasts.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.rahatRahman,
   },
   {
     id: "SIS-ADM-012",
@@ -161,7 +161,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "BA, Diploma in Public Relations",
     experience: "5+ Years in Academic Counseling & Applicant Services",
     bio: "Assists prospective parents with application forms, age criteria evaluations, and entrance test schedules.",
-    image: ASSETS.people.faculty,
+    image: ASSETS.staff.mdNazimNoman,
   },
   {
     id: "SIS-ADM-013",
@@ -172,7 +172,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "B.Com (Hons), M.Com in Accounting",
     experience: "6+ Years in Tuition Billing & Digital Ledger Reconciliation",
     bio: "Manages daily online fee receipts, payment slip verifications, and student tuition ledgers.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.mirMosharofHossen,
   },
   {
     id: "SIS-ADM-014",
@@ -183,7 +183,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "BA in Social Sciences",
     experience: "5+ Years in Office Coordination & Dispatch Logistics",
     bio: "Coordinates official administrative notices, courier distributions, and front-office reception support.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.abdurRazzakPappu,
   },
   {
     id: "SIS-ADM-015",
@@ -194,7 +194,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "Certified Campus Safety Officer, Ex-Defense Security Training",
     experience: "9+ Years in Perimeter Surveillance & Child Protection Protocols",
     bio: "Directs 24/7 security guards, CCTV surveillance, emergency evacuation protocols, and student pick-up security passes.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.kaizerSiddiquee,
   },
   {
     id: "SIS-ADM-016",
@@ -205,7 +205,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "BBA in Management",
     experience: "4+ Years in Administrative Record Keeping",
     bio: "Assists with student records archiving, verification letters, and administrative file maintenance.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.aminulIslamChowdhury,
   },
   {
     id: "SIS-ADM-017",
@@ -216,7 +216,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "BSS in Public Administration",
     experience: "4+ Years in Institutional Documentation & Scheduling",
     bio: "Coordinates room reservations, parent appointment logistics, and administrative communications.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.abeerulIslam,
   },
   {
     id: "SIS-ADM-018",
@@ -227,7 +227,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "BA (Hons), Diploma in Office Management",
     experience: "4+ Years in Operations Support",
     bio: "Provides coordination for examinations desk supplies, event stage setups, and classroom inventory.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.alAminChowdhury,
   },
   {
     id: "SIS-ADM-019",
@@ -238,7 +238,7 @@ const adminStaff: AdminMember[] = [
     qualifications: "B.Sc in Economics",
     experience: "3+ Years in Academic Support Services",
     bio: "Assists with student database entry, report card dispatch, and administrative helpline inquiries.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.abdullahAlMasud,
   },
 ];
 
@@ -383,7 +383,7 @@ export default function AdminTeamPage() {
                   height={440}
                   radius={22}
                   className={
-                    staff.image === ASSETS.people.vicePrincipal
+                    staff.image === ASSETS.staff.sharminAkterEva || staff.image === ASSETS.people.vicePrincipal
                       ? "shadow-2xl vice-principal-portrait-card group-hover:ring-2 group-hover:ring-[#92278F]/70 transition-all"
                       : "shadow-2xl group-hover:ring-2 group-hover:ring-[#92278F]/70 transition-all"
                   }
@@ -430,7 +430,7 @@ export default function AdminTeamPage() {
                   src={selectedAdmin.image}
                   alt={selectedAdmin.name}
                   fill
-                  className="object-cover"
+                  className="object-contain p-1"
                 />
               </div>
 

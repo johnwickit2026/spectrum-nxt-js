@@ -13,19 +13,19 @@ const advisors = [
     name: "Sharmin Akter Eva",
     role: "Vice Principal & Academic Head",
     bio: "Guiding pedagogical benchmarks, Cambridge curriculum alignment, continuous teacher training, and academic quality assurance.",
-    image: ASSETS.people.vicePrincipal,
+    image: ASSETS.staff.sharminAkterEva,
   },
   {
     name: "Shaykh Mahmudul Hasan",
     role: "Scholar & Head of Arabic",
     bio: "Directing Arabic language acquisition frameworks, Islamic curriculum standards, and moral development (Tarbiyah).",
-    image: ASSETS.people.founderCeo,
+    image: ASSETS.staff.shaykhMahmudulHasan,
   },
   {
     name: "Md. Ataullah",
     role: "Teacher- Curriculum and Lang.",
     bio: "Advising on English and mother-tongue language integration, phonics progression, and Cambridge curriculum assessment.",
-    image: ASSETS.people.teachersStaff,
+    image: ASSETS.staff.mdAtaullah,
   },
 ];
 
@@ -75,7 +75,7 @@ export default function AdvisorPage() {
                 width={320}
                 height={460}
                 radius={24}
-                className={adv.image === ASSETS.people.vicePrincipal ? "shadow-2xl vice-principal-portrait-card" : "shadow-2xl"}
+                className={adv.image === ASSETS.staff.sharminAkterEva || adv.image === ASSETS.people.vicePrincipal ? "shadow-2xl vice-principal-portrait-card" : "shadow-2xl"}
               />
             ))}
           </div>

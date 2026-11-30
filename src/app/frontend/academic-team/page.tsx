@@ -47,7 +47,7 @@ const academicTeamData: Teacher[] = [
     qualifications: "MA in English Literature, Cambridge & Edexcel Educational Leadership Diploma",
     experience: "12+ Years in British Curriculum Administration & Teacher Training",
     bio: "Oversees instructional standards, Cambridge international curriculum alignment, faculty development, and pastoral care across all campuses.",
-    image: ASSETS.people.vicePrincipal
+    image: ASSETS.staff.sharminAkterEva
   },
   { 
     id: "SIS-FAC-002",
@@ -59,7 +59,7 @@ const academicTeamData: Teacher[] = [
     qualifications: "M.Sc in Applied Mathematics, Certified Cambridge Stage Coordinator",
     experience: "7+ Years in Academic Operations & Examinations Coordination",
     bio: "Coordinates middle school timetabling, student attendance tracking, and Cambridge mock exam administration.",
-    image: ASSETS.people.teachersStaff 
+    image: ASSETS.staff.mdFahimFaysal
   },
   { 
     id: "SIS-FAC-003",
@@ -71,7 +71,7 @@ const academicTeamData: Teacher[] = [
     qualifications: "BA (Hons), MA in English, Cambridge Primary Stage Training",
     experience: "6+ Years in Early Years & Primary Curriculum Coordination",
     bio: "Specializes in early childhood phonics alignment, parental communication, and primary stage progress monitoring.",
-    image: ASSETS.people.faculty 
+    image: ASSETS.staff.nowrinSultana
   },
   { 
     id: "SIS-FAC-004",
@@ -83,7 +83,7 @@ const academicTeamData: Teacher[] = [
     qualifications: "Kamil Hadith & Classical Arabic Grammar, Certified Qari",
     experience: "14+ Years in Classical Quranic Arabic & Islamic Ethics",
     bio: "Guides Quranic Arabic morphology, Tajweed accuracy, and Islamic moral philosophy across all grade levels.",
-    image: ASSETS.people.founderCeo 
+    image: ASSETS.staff.shaykhMahmudulHasan
   },
   { 
     id: "SIS-FAC-005",
@@ -95,7 +95,7 @@ const academicTeamData: Teacher[] = [
     qualifications: "MA in Applied Linguistics, British Council CELTA Certified",
     experience: "8+ Years in Second Language Acquisition & Curriculum Design",
     bio: "Directs English curriculum progression, public speaking contests, and student linguistic assessment rubrics.",
-    image: ASSETS.people.teachersStaff 
+    image: ASSETS.staff.mdAtaullah
   },
 
   // Lead Teachers & Preceptors
@@ -109,7 +109,7 @@ const academicTeamData: Teacher[] = [
     qualifications: "B.Ed in Early Childhood Care & Education, Montessori Certified",
     experience: "8+ Years in Play Group, Nursery, and Phonics Instruction",
     bio: "Leads pre-primary stage educators with sensory learning modules, motor skill cultivation, and positive behavioral reinforcement.",
-    image: ASSETS.people.faculty 
+    image: ASSETS.staff.sumaiyaBintaShahid
   },
   { 
     id: "SIS-FAC-007",
@@ -121,7 +121,7 @@ const academicTeamData: Teacher[] = [
     qualifications: "Hafez-e-Quran, Sanad in Riwayah Hafs, Kamil in Islamic Studies",
     experience: "11+ Years in Hifz Memorization & Tarbiyah Preceptorship",
     bio: "Serves as Preceptor for residential and day Hifz students, guiding personalized daily Sabaq, Sabqi, and Manzil revisions.",
-    image: ASSETS.activities.hifzDepartment 
+    image: ASSETS.staff.mahmudulHasan
   },
   { 
     id: "SIS-FAC-008",
@@ -133,7 +133,7 @@ const academicTeamData: Teacher[] = [
     qualifications: "Al-Azhar University Graduate, Kamil in Fiqh & Hadith",
     experience: "9+ Years in Islamic Theology & Quran Recitation",
     bio: "Leads upper school religious coursework, inter-campus Arabic debates, and spiritual ethics seminars.",
-    image: ASSETS.activities.hifzDepartment 
+    image: ASSETS.staff.zakirAzhari
   },
   { 
     id: "SIS-FAC-009",
@@ -145,7 +145,7 @@ const academicTeamData: Teacher[] = [
     qualifications: "Hafez-e-Quran, Master of Islamic Studies",
     experience: "7+ Years in Primary Stage Quran Pedagogy",
     bio: "Nurtures foundational Quranic love, basic Tajweed rules, and daily Sunnah manners in young learners.",
-    image: ASSETS.activities.hifzDepartment 
+    image: ASSETS.staff.ashrafUddinMunna
   },
   { 
     id: "SIS-FAC-010",
@@ -157,7 +157,7 @@ const academicTeamData: Teacher[] = [
     qualifications: "B.Sc (Hons), M.Sc in Mathematics, Edexcel Primary Training",
     experience: "8+ Years in Upper Primary Mentorship & Preceptorship",
     bio: "Preceptor for Grade V, preparing students academically and emotionally for the secondary transition.",
-    image: ASSETS.people.faculty 
+    image: ASSETS.staff.rifatulZannat
   },
   { 
     id: "SIS-FAC-011",
@@ -169,7 +169,7 @@ const academicTeamData: Teacher[] = [
     qualifications: "BA (Hons), MA in English Literature",
     experience: "7+ Years in Key Stage 1 Preceptorship",
     bio: "Coordinates Grade I instructional integration, phonics progression, and compassionate classroom routines.",
-    image: ASSETS.people.faculty 
+    image: ASSETS.staff.abedaSultanaHappy
   },
   { 
     id: "SIS-FAC-012",
@@ -181,7 +181,7 @@ const academicTeamData: Teacher[] = [
     qualifications: "M.Sc in Physics, Cambridge Lower Secondary Trained",
     experience: "10+ Years in Laboratory Science & Problem-Based Learning",
     bio: "Leads experimental inquiry modules in physics and junior mathematics Olympiad coaching.",
-    image: ASSETS.people.teachersStaff 
+    image: ASSETS.staff.mdSaifulBari
   },
   { 
     id: "SIS-FAC-013",
@@ -193,7 +193,7 @@ const academicTeamData: Teacher[] = [
     qualifications: "B.Sc (Hons) in Environmental Science, B.Ed",
     experience: "6+ Years in Elementary Inquiry & Stage Mentoring",
     bio: "Guides Grade III students through hands-on science projects, creative writing, and moral character studies.",
-    image: ASSETS.people.faculty 
+    image: ASSETS.staff.noshinTaranoom
   },
   { 
     id: "SIS-FAC-014",
@@ -205,71 +205,71 @@ const academicTeamData: Teacher[] = [
     qualifications: "MA in English Language Teaching (ELT)",
     experience: "6+ Years in Early Primary Literacy & Preceptorship",
     bio: "Focuses on interactive reading clubs, vocabulary immersion, and holistic social development for Grade II learners.",
-    image: ASSETS.people.faculty 
+    image: ASSETS.staff.nuzhatAshrafMahsa
   },
 
   // Al Quran & Religious Department / Hifz Faculty
-  { id: "SIS-FAC-015", name: "Khaled Saifullah", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "khaled.saifullah@spectrumintlschool.com", qualifications: "Certified Qari, Kamil Hadith", experience: "5+ Years", bio: "Instructs students in correct Arabic letter articulation (Makharij) and melodious Tajweed recitation.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-016", name: "Yousuf Jamil", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "yousuf.jamil@spectrumintlschool.com", qualifications: "Hafez-e-Quran, Sanad in Tajweed", experience: "6+ Years", bio: "Specializes in rhythmic Quran recitation and early Tajweed habituation.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-017", name: "Md. Shihab Uddin", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "shihab.uddin@spectrumintlschool.com", qualifications: "Master of Islamic Studies", experience: "4+ Years", bio: "Guides primary and middle school classes in Quranic memorization and moral stories.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-018", name: "Md. Rasel Ahmed", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "rasel.ahmed@spectrumintlschool.com", qualifications: "Hafez-e-Quran, Kamil Tafseer", experience: "7+ Years", bio: "Coaches students in Quranic Arabic vocabulary and daily Surah review.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-019", name: "Md. Saiful Islam (Maolana)", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "saiful.maolana@spectrumintlschool.com", qualifications: "Maolana, Certified Islamic Preacher", experience: "10+ Years", bio: "Oversees Islamic cultural activities, Friday Jummah khutbahs, and moral Tarbiyah.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-020", name: "Omar Farok", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "omar.farok@spectrumintlschool.com", qualifications: "Hafez-e-Quran", experience: "5+ Years", bio: "Specializes in individual student recitation guidance and error correction.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-021", name: "Md. Mushfikur Rahman", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "mushfikur.rahman@spectrumintlschool.com", qualifications: "Bachelor in Islamic Studies", experience: "4+ Years", bio: "Teaches Islamic history, Prophetic biographies (Seerah), and Quranic basics.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-022", name: "Mahbubur Rahman Bhuiyan", role: "Teacher- Hifz", category: "Quran & Islamic", department: "Hifz Department", email: "mahbubur.bhuiyan@spectrumintlschool.com", qualifications: "Hafez-e-Quran, Hifz Section Mentor", experience: "9+ Years", bio: "Dedicated residential Hifz teacher supervising daily Quran memorization quotas.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-023", name: "Mufti Zahid Hasan", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "mufti.zahid@spectrumintlschool.com", qualifications: "Mufti, Certified Islamic Scholar", experience: "8+ Years", bio: "Provides theological counseling and teaches advanced Islamic jurisprudential principles.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-024", name: "Abul Hayat Muhammad Yahya", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "yahya.quran@spectrumintlschool.com", qualifications: "Kamil in Islamic Studies", experience: "6+ Years", bio: "Teaches classical Quranic recitation and Arabic phonetic roots.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-025", name: "Jawadul Haque", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "jawadul.haque@spectrumintlschool.com", qualifications: "Hafez-e-Quran", experience: "4+ Years", bio: "Guides junior boys in Quran memorization and melodic recitation.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-026", name: "Abu Jar Gifari Talukdar", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "abujar.talukdar@spectrumintlschool.com", qualifications: "Master in Arabic Literature", experience: "5+ Years", bio: "Coordinates Arabic spelling bee practice and daily Du'a recitations.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-027", name: "Md. Saidor Rahman", role: "Teacher- Hifz", category: "Quran & Islamic", department: "Hifz Department", email: "saidor.rahman@spectrumintlschool.com", qualifications: "Hafez-e-Quran", experience: "7+ Years", bio: "Instructs senior Hifz students during accelerated memorization sessions.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-028", name: "Md. Fayzur Rahman", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "fayzur.rahman@spectrumintlschool.com", qualifications: "Kamil Hadith", experience: "6+ Years", bio: "Instructs students in Quranic recitation, prayer etiquettes, and moral discipline.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-029", name: "Ariful Islam (Billah)", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "ariful.billah@spectrumintlschool.com", qualifications: "Hafez-e-Quran", experience: "4+ Years", bio: "Mentors young students in foundational Noorani Qaida and Juz Amma.", image: ASSETS.activities.hifzDepartment },
-  { id: "SIS-FAC-030", name: "Saiful Islam (Hafez)", role: "Teacher- Hifz", category: "Quran & Islamic", department: "Hifz Department", email: "saiful.hafez@spectrumintlschool.com", qualifications: "Hafez-e-Quran", experience: "8+ Years", bio: "Conducts intensive Tajweed and Manzil revision sessions for Hifz department learners.", image: ASSETS.activities.hifzDepartment },
+  { id: "SIS-FAC-015", name: "Khaled Saifullah", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "khaled.saifullah@spectrumintlschool.com", qualifications: "Certified Qari, Kamil Hadith", experience: "5+ Years", bio: "Instructs students in correct Arabic letter articulation (Makharij) and melodious Tajweed recitation.", image: ASSETS.staff.khaledSaifullah},
+  { id: "SIS-FAC-016", name: "Yousuf Jamil", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "yousuf.jamil@spectrumintlschool.com", qualifications: "Hafez-e-Quran, Sanad in Tajweed", experience: "6+ Years", bio: "Specializes in rhythmic Quran recitation and early Tajweed habituation.", image: ASSETS.staff.yousufJamil},
+  { id: "SIS-FAC-017", name: "Md. Shihab Uddin", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "shihab.uddin@spectrumintlschool.com", qualifications: "Master of Islamic Studies", experience: "4+ Years", bio: "Guides primary and middle school classes in Quranic memorization and moral stories.", image: ASSETS.staff.muftiShihabUddin},
+  { id: "SIS-FAC-018", name: "Md. Rasel Ahmed", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "rasel.ahmed@spectrumintlschool.com", qualifications: "Hafez-e-Quran, Kamil Tafseer", experience: "7+ Years", bio: "Coaches students in Quranic Arabic vocabulary and daily Surah review.", image: ASSETS.staff.mdRaselAhmed},
+  { id: "SIS-FAC-019", name: "Md. Saiful Islam (Maolana)", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "saiful.maolana@spectrumintlschool.com", qualifications: "Maolana, Certified Islamic Preacher", experience: "10+ Years", bio: "Oversees Islamic cultural activities, Friday Jummah khutbahs, and moral Tarbiyah.", image: ASSETS.staff.saifulIslamMaolana},
+  { id: "SIS-FAC-020", name: "Omar Farok", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "omar.farok@spectrumintlschool.com", qualifications: "Hafez-e-Quran", experience: "5+ Years", bio: "Specializes in individual student recitation guidance and error correction.", image: ASSETS.staff.omarFarok},
+  { id: "SIS-FAC-021", name: "Md. Mushfikur Rahman", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "mushfikur.rahman@spectrumintlschool.com", qualifications: "Bachelor in Islamic Studies", experience: "4+ Years", bio: "Teaches Islamic history, Prophetic biographies (Seerah), and Quranic basics.", image: ASSETS.staff.mdMushfikurRahman},
+  { id: "SIS-FAC-022", name: "Mahbubur Rahman Bhuiyan", role: "Teacher- Hifz", category: "Quran & Islamic", department: "Hifz Department", email: "mahbubur.bhuiyan@spectrumintlschool.com", qualifications: "Hafez-e-Quran, Hifz Section Mentor", experience: "9+ Years", bio: "Dedicated residential Hifz teacher supervising daily Quran memorization quotas.", image: ASSETS.staff.mahbuburRahmanBhuiyan},
+  { id: "SIS-FAC-023", name: "Mufti Zahid Hasan", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "mufti.zahid@spectrumintlschool.com", qualifications: "Mufti, Certified Islamic Scholar", experience: "8+ Years", bio: "Provides theological counseling and teaches advanced Islamic jurisprudential principles.", image: ASSETS.staff.zahidHasan},
+  { id: "SIS-FAC-024", name: "Abul Hayat Muhammad Yahya", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "yahya.quran@spectrumintlschool.com", qualifications: "Kamil in Islamic Studies", experience: "6+ Years", bio: "Teaches classical Quranic recitation and Arabic phonetic roots.", image: ASSETS.staff.abulHayatYahya},
+  { id: "SIS-FAC-025", name: "Jawadul Haque", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "jawadul.haque@spectrumintlschool.com", qualifications: "Hafez-e-Quran", experience: "4+ Years", bio: "Guides junior boys in Quran memorization and melodic recitation.", image: ASSETS.staff.jawadulHaque},
+  { id: "SIS-FAC-026", name: "Abu Jar Gifari Talukdar", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "abujar.talukdar@spectrumintlschool.com", qualifications: "Master in Arabic Literature", experience: "5+ Years", bio: "Coordinates Arabic spelling bee practice and daily Du'a recitations.", image: ASSETS.staff.abuJarGifariTalukdar },
+  { id: "SIS-FAC-027", name: "Md. Saidor Rahman", role: "Teacher- Hifz", category: "Quran & Islamic", department: "Hifz Department", email: "saidor.rahman@spectrumintlschool.com", qualifications: "Hafez-e-Quran", experience: "7+ Years", bio: "Instructs senior Hifz students during accelerated memorization sessions.", image: ASSETS.staff.mdSaidurRahman},
+  { id: "SIS-FAC-028", name: "Md. Fayzur Rahman", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "fayzur.rahman@spectrumintlschool.com", qualifications: "Kamil Hadith", experience: "6+ Years", bio: "Instructs students in Quranic recitation, prayer etiquettes, and moral discipline.", image: ASSETS.staff.mdFayzurRahman},
+  { id: "SIS-FAC-029", name: "Ariful Islam (Billah)", role: "Teacher- Al Quran", category: "Quran & Islamic", department: "Al Quran Faculty", email: "ariful.billah@spectrumintlschool.com", qualifications: "Hafez-e-Quran", experience: "4+ Years", bio: "Mentors young students in foundational Noorani Qaida and Juz Amma.", image: ASSETS.staff.arifulIslamBillah },
+  { id: "SIS-FAC-030", name: "Saiful Islam (Hafez)", role: "Teacher- Hifz", category: "Quran & Islamic", department: "Hifz Department", email: "saiful.hafez@spectrumintlschool.com", qualifications: "Hafez-e-Quran", experience: "8+ Years", bio: "Conducts intensive Tajweed and Manzil revision sessions for Hifz department learners.", image: ASSETS.staff.saifulIslamHafez},
 
   // Faculty & Teachers (Cambridge & Edexcel Academics)
-  { id: "SIS-FAC-031", name: "Adnan Mustafa Sami", role: "Teacher", category: "Faculty & Teachers", department: "Mathematics & Computing", email: "adnan.sami@spectrumintlschool.com", qualifications: "B.Sc in Computer Science & Engineering", experience: "5+ Years", bio: "Inspires students with analytical problem-solving, Scratch coding, and Cambridge math.", image: ASSETS.people.teachersStaff },
-  { id: "SIS-FAC-032", name: "Mahfuza Yesmin Khan Tanni", role: "Teacher", category: "Faculty & Teachers", department: "English & Social Studies", email: "mahfuza.tanni@spectrumintlschool.com", qualifications: "MA in English Literature", experience: "6+ Years", bio: "Nurtures creative writing, grammar precision, and public speaking in middle school.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-033", name: "Tanea Kamal", role: "Teacher", category: "Faculty & Teachers", department: "General Sciences", email: "tanea.kamal@spectrumintlschool.com", qualifications: "M.Sc in Chemistry", experience: "5+ Years", bio: "Conducts practical laboratory experiments and fosters scientific inquiry in junior grades.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-034", name: "Asaduzzaman Asad", role: "Teacher", category: "Faculty & Teachers", department: "Mathematics", email: "asaduzzaman@spectrumintlschool.com", qualifications: "M.Sc in Pure Mathematics", experience: "7+ Years", bio: "Develops conceptual mathematical mastery and prepares candidates for Cambridge assessments.", image: ASSETS.people.teachersStaff },
-  { id: "SIS-FAC-035", name: "Sanjin Sultana", role: "Teacher", category: "Faculty & Teachers", department: "Primary Academics", email: "sanjin.sultana@spectrumintlschool.com", qualifications: "BA (Hons) in English", experience: "4+ Years", bio: "Focuses on interactive phonics, story circles, and supportive classroom dialogue.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-036", name: "Fariha Newaz", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "fariha.newaz@spectrumintlschool.com", qualifications: "B.Sc in Biochemistry", experience: "4+ Years", bio: "Inspires primary students with curious observations about the living world and nature.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-037", name: "Tahmina Rahman Tanjin", role: "Teacher", category: "Faculty & Teachers", department: "English Literature", email: "tahmina.tanjin@spectrumintlschool.com", qualifications: "MA in English", experience: "6+ Years", bio: "Mentors debate participants and teaches expressive English comprehension and drama.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-038", name: "Afia Sumya", role: "Teacher", category: "Faculty & Teachers", department: "Early Years", email: "afia.sumya@spectrumintlschool.com", qualifications: "B.Ed in Primary Education", experience: "3+ Years", bio: "Builds a safe, encouraging classroom where early learners develop confidence and joy.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-039", name: "Mahea Farin Momo", role: "Teacher", category: "Faculty & Teachers", department: "General Studies", email: "mahea.momo@spectrumintlschool.com", qualifications: "B.Sc in Environmental Science", experience: "4+ Years", bio: "Coordinates green campus initiatives and environmental science inquiry projects.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-040", name: "Md. Aftab", role: "Teacher", category: "Faculty & Teachers", department: "Secondary Sciences", email: "md.aftab@spectrumintlschool.com", qualifications: "M.Sc in Physics", experience: "8+ Years", bio: "Prepares senior learners for British Council Cambridge IGCSE and A-Level physics.", image: ASSETS.people.teachersStaff },
-  { id: "SIS-FAC-041", name: "Md. Kawsar Ahmad", role: "Teacher", category: "Faculty & Teachers", department: "Mathematics", email: "kawsar.ahmad@spectrumintlschool.com", qualifications: "B.Sc in Mathematics & Statistics", experience: "5+ Years", bio: "Demystifies algebra and geometry with visual models and real-world logic problems.", image: ASSETS.people.teachersStaff },
-  { id: "SIS-FAC-042", name: "Jabunnasa Moushumi", role: "Teacher", category: "Faculty & Teachers", department: "Language & Literature", email: "jabunnasa@spectrumintlschool.com", qualifications: "MA in Bengali & Cultural Studies", experience: "7+ Years", bio: "Teaches Bengali language appreciation, creative poetry, and national history.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-043", name: "Md. Ashraf Ullah", role: "Teacher", category: "Faculty & Teachers", department: "Social Sciences & History", email: "ashraf.ullah@spectrumintlschool.com", qualifications: "Master in World History", experience: "6+ Years", bio: "Guides students through critical world historical milestones, geography, and civic leadership.", image: ASSETS.people.teachersStaff },
-  { id: "SIS-FAC-044", name: "Mohammad Mohiuddin Sarker", role: "Teacher", category: "Faculty & Teachers", department: "Commerce & Economics", email: "mohiuddin.sarker@spectrumintlschool.com", qualifications: "M.Com in Accounting", experience: "9+ Years", bio: "Teaches O & A Level business studies, accounting principles, and entrepreneurship.", image: ASSETS.people.teachersStaff },
-  { id: "SIS-FAC-045", name: "Sumaiya Akter", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "sumaiya.akter@spectrumintlschool.com", qualifications: "BA in Education", experience: "4+ Years", bio: "Creates engaging early numeracy games and guided reading exercises.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-046", name: "Md Shahadat Hossain (Shanto)", role: "Teacher- Art and Craft", category: "Faculty & Teachers", department: "Fine Arts & Crafts", email: "shahadat.art@spectrumintlschool.com", qualifications: "BFA in Fine Arts, Charukala", experience: "6+ Years", bio: "Nurtures creative visualization, water color painting, calligraphy, and exhibition crafts.", image: ASSETS.people.teachersStaff },
-  { id: "SIS-FAC-047", name: "Sayma Binte Bashar", role: "Teacher Assistant", category: "Faculty & Teachers", department: "Primary Support", email: "sayma.bashar@spectrumintlschool.com", qualifications: "BA in English", experience: "3+ Years", bio: "Provides targeted remedial instruction and personalized support during class routines.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-048", name: "Samia Nushrat", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "samia.nushrat@spectrumintlschool.com", qualifications: "B.Sc in Psychology", experience: "4+ Years", bio: "Applies developmental psychology principles to create inclusive, empathetic learning spaces.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-049", name: "Md. Sagir Ahammad", role: "Teacher", category: "Faculty & Teachers", department: "Physical Education & Sports", email: "sagir.ahammad@spectrumintlschool.com", qualifications: "B.P.Ed, Certified Athletics Coach", experience: "8+ Years", bio: "Directs inter-house athletics, fitness regimens, sprint training, and tournament safety.", image: ASSETS.people.teachersStaff },
-  { id: "SIS-FAC-050", name: "Mashiyat Shahrin", role: "Teacher", category: "Faculty & Teachers", department: "Science Faculty", email: "mashiyat.shahrin@spectrumintlschool.com", qualifications: "B.Sc in Biotechnology", experience: "4+ Years", bio: "Leads cellular biology experiments and environmental awareness clubs.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-051", name: "Al- Mohosana Niru", role: "Teacher", category: "Faculty & Teachers", department: "Language Department", email: "mohosana.niru@spectrumintlschool.com", qualifications: "MA in Linguistics", experience: "5+ Years", bio: "Focuses on conversational fluency, spelling competitions, and phonics root learning.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-052", name: "Afrin Nahar", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "afrin.nahar@spectrumintlschool.com", qualifications: "B.Sc in Home Economics", experience: "4+ Years", bio: "Encourages positive social collaboration and joyful learning habits in young children.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-053", name: "Maliha Benta Feroz", role: "Teacher", category: "Faculty & Teachers", department: "Social Sciences", email: "maliha.feroz@spectrumintlschool.com", qualifications: "BSS in Sociology", experience: "3+ Years", bio: "Guides primary learners in civic responsibility, global cultures, and family values.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-054", name: "Niger Sultana", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "niger.sultana@spectrumintlschool.com", qualifications: "BA (Hons) in English", experience: "5+ Years", bio: "Coordinates primary reading logs, spelling bees, and daily recitation practice.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-055", name: "Hozaefa Bilkis Liza", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "hozaefa.liza@spectrumintlschool.com", qualifications: "B.Ed in Elementary Education", experience: "5+ Years", bio: "Focuses on child-centered active learning and positive behavioral development.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-056", name: "Sumaiya Meem", role: "Teacher", category: "Faculty & Teachers", department: "Early Childhood", email: "sumaiya.meem@spectrumintlschool.com", qualifications: "BA in Education", experience: "3+ Years", bio: "Inspires Nursery and Kindergarten learners with songs, sensory crafts, and storytelling.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-057", name: "Faysal Hossain Noman", role: "Teacher", category: "Faculty & Teachers", department: "Mathematics", email: "faysal.noman@spectrumintlschool.com", qualifications: "B.Sc in Civil Engineering", experience: "4+ Years", bio: "Teaches applied math, geometry, and spatial reasoning with engineering examples.", image: ASSETS.people.teachersStaff },
-  { id: "SIS-FAC-058", name: "Atika Ashek", role: "Assistant Teacher and Pediatric Healthcare Staff", category: "Faculty & Teachers", department: "Pediatric Healthcare & Academic Support", email: "atika.ashek@spectrumintlschool.com", qualifications: "Diploma in Nursing & Child Healthcare, B.Sc", experience: "6+ Years", bio: "Oversees student campus wellness, medical checkups, and early childhood classroom support.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-059", name: "Tasmia Ahmed", role: "Teacher", category: "Faculty & Teachers", department: "English", email: "tasmia.ahmed@spectrumintlschool.com", qualifications: "MA in English Literature", experience: "4+ Years", bio: "Specializes in comprehension strategies, phonics development, and poetry reading.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-060", name: "Afroza Akter", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "afroza.akter@spectrumintlschool.com", qualifications: "BA in Education", experience: "4+ Years", bio: "Nurtures creative curiosity and polite social values in foundational classes.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-061", name: "Mohammad Khan Shamim", role: "Teacher", category: "Faculty & Teachers", department: "General Studies", email: "khan.shamim@spectrumintlschool.com", qualifications: "M.Sc in Applied Chemistry", experience: "7+ Years", bio: "Teaches middle school general science and assists in science fair project preparation.", image: ASSETS.people.teachersStaff },
-  { id: "SIS-FAC-062", name: "Munia Khan", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "munia.khan@spectrumintlschool.com", qualifications: "BA in English", experience: "3+ Years", bio: "Encourages young learners with interactive vocabulary flashcards and phonics songs.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-063", name: "Rifat Sharmin", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "rifat.sharmin@spectrumintlschool.com", qualifications: "B.Sc in Botany", experience: "4+ Years", bio: "Introduces elementary botany, plant life cycles, and nature appreciation.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-064", name: "Ayasha Siddika", role: "Teacher", category: "Faculty & Teachers", department: "Islamic Studies", email: "ayasha.siddika@spectrumintlschool.com", qualifications: "Kamil in Hadith & Islamic Studies", experience: "5+ Years", bio: "Teaches Islamic moral ethics (Akhlaq), daily Sunnah, and female student mentorship.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-065", name: "Md. Sumsul Arfin", role: "Teacher", category: "Faculty & Teachers", department: "Information Technology", email: "sumsul.arfin@spectrumintlschool.com", qualifications: "B.Sc in Computer Science", experience: "5+ Years", bio: "Instructs coding basics, typing speed, and digital citizenship in our computer labs.", image: ASSETS.people.teachersStaff },
-  { id: "SIS-FAC-066", name: "Humayra Hasan", role: "Teacher", category: "Faculty & Teachers", department: "Early Years", email: "humayra.hasan@spectrumintlschool.com", qualifications: "B.Ed in Early Childhood", experience: "3+ Years", bio: "Builds a joyful, supportive foundation for young toddlers taking their first school steps.", image: ASSETS.people.faculty },
-  { id: "SIS-FAC-067", name: "Rahimul Abedin Foysal", role: "Co-Teacher", category: "Faculty & Teachers", department: "Primary Support", email: "rahimul.foysal@spectrumintlschool.com", qualifications: "B.Sc in Mathematics", experience: "3+ Years", bio: "Assists lead teachers with small-group mathematics remediation and task review.", image: ASSETS.people.teachersStaff },
-  { id: "SIS-FAC-068", name: "Mohammad Mahfuzur Rahman", role: "Co-Teacher", category: "Faculty & Teachers", department: "Academic Support", email: "mahfuzur.rahman@spectrumintlschool.com", qualifications: "BA in English", experience: "3+ Years", bio: "Supports classroom literacy stations, reading remediation, and homework clinics.", image: ASSETS.people.teachersStaff },
+  { id: "SIS-FAC-031", name: "Adnan Mustafa Sami", role: "Teacher", category: "Faculty & Teachers", department: "Mathematics & Computing", email: "adnan.sami@spectrumintlschool.com", qualifications: "B.Sc in Computer Science & Engineering", experience: "5+ Years", bio: "Inspires students with analytical problem-solving, Scratch coding, and Cambridge math.", image: ASSETS.staff.adnanSami},
+  { id: "SIS-FAC-032", name: "Mahfuza Yesmin Khan Tanni", role: "Teacher", category: "Faculty & Teachers", department: "English & Social Studies", email: "mahfuza.tanni@spectrumintlschool.com", qualifications: "MA in English Literature", experience: "6+ Years", bio: "Nurtures creative writing, grammar precision, and public speaking in middle school.", image: ASSETS.staff.mahfuzaYesminKhanTanni },
+  { id: "SIS-FAC-033", name: "Tanea Kamal", role: "Teacher", category: "Faculty & Teachers", department: "General Sciences", email: "tanea.kamal@spectrumintlschool.com", qualifications: "M.Sc in Chemistry", experience: "5+ Years", bio: "Conducts practical laboratory experiments and fosters scientific inquiry in junior grades.", image: ASSETS.staff.taneaKamal},
+  { id: "SIS-FAC-034", name: "Asaduzzaman Asad", role: "Teacher", category: "Faculty & Teachers", department: "Mathematics", email: "asaduzzaman@spectrumintlschool.com", qualifications: "M.Sc in Pure Mathematics", experience: "7+ Years", bio: "Develops conceptual mathematical mastery and prepares candidates for Cambridge assessments.", image: ASSETS.staff.asaduzzamanAsad},
+  { id: "SIS-FAC-035", name: "Sanjin Sultana", role: "Teacher", category: "Faculty & Teachers", department: "Primary Academics", email: "sanjin.sultana@spectrumintlschool.com", qualifications: "BA (Hons) in English", experience: "4+ Years", bio: "Focuses on interactive phonics, story circles, and supportive classroom dialogue.", image: ASSETS.staff.sanjinSultana},
+  { id: "SIS-FAC-036", name: "Fariha Newaz", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "fariha.newaz@spectrumintlschool.com", qualifications: "B.Sc in Biochemistry", experience: "4+ Years", bio: "Inspires primary students with curious observations about the living world and nature.", image: ASSETS.staff.farihaNewaz},
+  { id: "SIS-FAC-037", name: "Tahmina Rahman Tanjin", role: "Teacher", category: "Faculty & Teachers", department: "English Literature", email: "tahmina.tanjin@spectrumintlschool.com", qualifications: "MA in English", experience: "6+ Years", bio: "Mentors debate participants and teaches expressive English comprehension and drama.", image: ASSETS.staff.tahminaRahmanTanjin},
+  { id: "SIS-FAC-038", name: "Afia Sumya", role: "Teacher", category: "Faculty & Teachers", department: "Early Years", email: "afia.sumya@spectrumintlschool.com", qualifications: "B.Ed in Primary Education", experience: "3+ Years", bio: "Builds a safe, encouraging classroom where early learners develop confidence and joy.", image: ASSETS.staff.afiaSumya},
+  { id: "SIS-FAC-039", name: "Mahea Farin Momo", role: "Teacher", category: "Faculty & Teachers", department: "General Studies", email: "mahea.momo@spectrumintlschool.com", qualifications: "B.Sc in Environmental Science", experience: "4+ Years", bio: "Coordinates green campus initiatives and environmental science inquiry projects.", image: ASSETS.staff.maheaFarinMomo},
+  { id: "SIS-FAC-040", name: "Md. Aftab", role: "Teacher", category: "Faculty & Teachers", department: "Secondary Sciences", email: "md.aftab@spectrumintlschool.com", qualifications: "M.Sc in Physics", experience: "8+ Years", bio: "Prepares senior learners for British Council Cambridge IGCSE and A-Level physics.", image: ASSETS.staff.mdAftab},
+  { id: "SIS-FAC-041", name: "Md. Kawsar Ahmad", role: "Teacher", category: "Faculty & Teachers", department: "Mathematics", email: "kawsar.ahmad@spectrumintlschool.com", qualifications: "B.Sc in Mathematics & Statistics", experience: "5+ Years", bio: "Demystifies algebra and geometry with visual models and real-world logic problems.", image: ASSETS.staff.mdKawsarAhmad},
+  { id: "SIS-FAC-042", name: "Jabunnasa Moushumi", role: "Teacher", category: "Faculty & Teachers", department: "Language & Literature", email: "jabunnasa@spectrumintlschool.com", qualifications: "MA in Bengali & Cultural Studies", experience: "7+ Years", bio: "Teaches Bengali language appreciation, creative poetry, and national history.", image: ASSETS.staff.jabunnasaMoushumi},
+  { id: "SIS-FAC-043", name: "Md. Ashraf Ullah", role: "Teacher", category: "Faculty & Teachers", department: "Social Sciences & History", email: "ashraf.ullah@spectrumintlschool.com", qualifications: "Master in World History", experience: "6+ Years", bio: "Guides students through critical world historical milestones, geography, and civic leadership.", image: ASSETS.staff.mdAshrafUllah},
+  { id: "SIS-FAC-044", name: "Mohammad Mohiuddin Sarker", role: "Teacher", category: "Faculty & Teachers", department: "Commerce & Economics", email: "mohiuddin.sarker@spectrumintlschool.com", qualifications: "M.Com in Accounting", experience: "9+ Years", bio: "Teaches O & A Level business studies, accounting principles, and entrepreneurship.", image: ASSETS.staff.mohammadMohiuddinSarker},
+  { id: "SIS-FAC-045", name: "Sumaiya Akter", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "sumaiya.akter@spectrumintlschool.com", qualifications: "BA in Education", experience: "4+ Years", bio: "Creates engaging early numeracy games and guided reading exercises.", image: ASSETS.staff.sumaiyaAkter},
+  { id: "SIS-FAC-046", name: "Md Shahadat Hossain (Shanto)", role: "Teacher- Art and Craft", category: "Faculty & Teachers", department: "Fine Arts & Crafts", email: "shahadat.art@spectrumintlschool.com", qualifications: "BFA in Fine Arts, Charukala", experience: "6+ Years", bio: "Nurtures creative visualization, water color painting, calligraphy, and exhibition crafts.", image: ASSETS.staff.mdShahadatShanto},
+  { id: "SIS-FAC-047", name: "Sayma Binte Bashar", role: "Teacher Assistant", category: "Faculty & Teachers", department: "Primary Support", email: "sayma.bashar@spectrumintlschool.com", qualifications: "BA in English", experience: "3+ Years", bio: "Provides targeted remedial instruction and personalized support during class routines.", image: ASSETS.staff.saymaBinteBashar},
+  { id: "SIS-FAC-048", name: "Samia Nushrat", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "samia.nushrat@spectrumintlschool.com", qualifications: "B.Sc in Psychology", experience: "4+ Years", bio: "Applies developmental psychology principles to create inclusive, empathetic learning spaces.", image: ASSETS.staff.samiaNushrat},
+  { id: "SIS-FAC-049", name: "Md. Sagir Ahammad", role: "Teacher", category: "Faculty & Teachers", department: "Physical Education & Sports", email: "sagir.ahammad@spectrumintlschool.com", qualifications: "B.P.Ed, Certified Athletics Coach", experience: "8+ Years", bio: "Directs inter-house athletics, fitness regimens, sprint training, and tournament safety.", image: ASSETS.staff.mdSagirAhammad },
+  { id: "SIS-FAC-050", name: "Mashiyat Shahrin", role: "Teacher", category: "Faculty & Teachers", department: "Science Faculty", email: "mashiyat.shahrin@spectrumintlschool.com", qualifications: "B.Sc in Biotechnology", experience: "4+ Years", bio: "Leads cellular biology experiments and environmental awareness clubs.", image: ASSETS.staff.mashiyatShahrin},
+  { id: "SIS-FAC-051", name: "Al- Mohosana Niru", role: "Teacher", category: "Faculty & Teachers", department: "Language Department", email: "mohosana.niru@spectrumintlschool.com", qualifications: "MA in Linguistics", experience: "5+ Years", bio: "Focuses on conversational fluency, spelling competitions, and phonics root learning.", image: ASSETS.staff.alMohosanaNiru},
+  { id: "SIS-FAC-052", name: "Afrin Nahar", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "afrin.nahar@spectrumintlschool.com", qualifications: "B.Sc in Home Economics", experience: "4+ Years", bio: "Encourages positive social collaboration and joyful learning habits in young children.", image: ASSETS.staff.afrinNahar},
+  { id: "SIS-FAC-053", name: "Maliha Benta Feroz", role: "Teacher", category: "Faculty & Teachers", department: "Social Sciences", email: "maliha.feroz@spectrumintlschool.com", qualifications: "BSS in Sociology", experience: "3+ Years", bio: "Guides primary learners in civic responsibility, global cultures, and family values.", image: ASSETS.staff.malihaBentaFeroz},
+  { id: "SIS-FAC-054", name: "Niger Sultana", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "niger.sultana@spectrumintlschool.com", qualifications: "BA (Hons) in English", experience: "5+ Years", bio: "Coordinates primary reading logs, spelling bees, and daily recitation practice.", image: ASSETS.staff.nigerSultana},
+  { id: "SIS-FAC-055", name: "Hozaefa Bilkis Liza", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "hozaefa.liza@spectrumintlschool.com", qualifications: "B.Ed in Elementary Education", experience: "5+ Years", bio: "Focuses on child-centered active learning and positive behavioral development.", image: ASSETS.staff.hozaefaBilkisLiza},
+  { id: "SIS-FAC-056", name: "Sumaiya Meem", role: "Teacher", category: "Faculty & Teachers", department: "Early Childhood", email: "sumaiya.meem@spectrumintlschool.com", qualifications: "BA in Education", experience: "3+ Years", bio: "Inspires Nursery and Kindergarten learners with songs, sensory crafts, and storytelling.", image: ASSETS.staff.sumaiyaMeem},
+  { id: "SIS-FAC-057", name: "Faysal Hossain Noman", role: "Teacher", category: "Faculty & Teachers", department: "Mathematics", email: "faysal.noman@spectrumintlschool.com", qualifications: "B.Sc in Civil Engineering", experience: "4+ Years", bio: "Teaches applied math, geometry, and spatial reasoning with engineering examples.", image: ASSETS.staff.faysalHossainNoman},
+  { id: "SIS-FAC-058", name: "Atika Ashek", role: "Assistant Teacher and Pediatric Healthcare Staff", category: "Faculty & Teachers", department: "Pediatric Healthcare & Academic Support", email: "atika.ashek@spectrumintlschool.com", qualifications: "Diploma in Nursing & Child Healthcare, B.Sc", experience: "6+ Years", bio: "Oversees student campus wellness, medical checkups, and early childhood classroom support.", image: ASSETS.staff.atikaAshek},
+  { id: "SIS-FAC-059", name: "Tasmia Ahmed", role: "Teacher", category: "Faculty & Teachers", department: "English", email: "tasmia.ahmed@spectrumintlschool.com", qualifications: "MA in English Literature", experience: "4+ Years", bio: "Specializes in comprehension strategies, phonics development, and poetry reading.", image: ASSETS.staff.tasmiaAhmed },
+  { id: "SIS-FAC-060", name: "Afroza Akter", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "afroza.akter@spectrumintlschool.com", qualifications: "BA in Education", experience: "4+ Years", bio: "Nurtures creative curiosity and polite social values in foundational classes.", image: ASSETS.staff.afrozaAkterSupport },
+  { id: "SIS-FAC-061", name: "Mohammad Khan Shamim", role: "Teacher", category: "Faculty & Teachers", department: "General Studies", email: "khan.shamim@spectrumintlschool.com", qualifications: "M.Sc in Applied Chemistry", experience: "7+ Years", bio: "Teaches middle school general science and assists in science fair project preparation.", image: ASSETS.staff.mohammadKhanShamim },
+  { id: "SIS-FAC-062", name: "Munia Khan", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "munia.khan@spectrumintlschool.com", qualifications: "BA in English", experience: "3+ Years", bio: "Encourages young learners with interactive vocabulary flashcards and phonics songs.", image: ASSETS.staff.muniaKhan },
+  { id: "SIS-FAC-063", name: "Rifat Sharmin", role: "Teacher", category: "Faculty & Teachers", department: "Primary Section", email: "rifat.sharmin@spectrumintlschool.com", qualifications: "B.Sc in Botany", experience: "4+ Years", bio: "Introduces elementary botany, plant life cycles, and nature appreciation.", image: ASSETS.staff.rifatSharmin},
+  { id: "SIS-FAC-064", name: "Ayasha Siddika", role: "Teacher", category: "Faculty & Teachers", department: "Islamic Studies", email: "ayasha.siddika@spectrumintlschool.com", qualifications: "Kamil in Hadith & Islamic Studies", experience: "5+ Years", bio: "Teaches Islamic moral ethics (Akhlaq), daily Sunnah, and female student mentorship.", image: ASSETS.staff.ayashaSiddika},
+  { id: "SIS-FAC-065", name: "Md. Sumsul Arfin", role: "Teacher", category: "Faculty & Teachers", department: "Information Technology", email: "sumsul.arfin@spectrumintlschool.com", qualifications: "B.Sc in Computer Science", experience: "5+ Years", bio: "Instructs coding basics, typing speed, and digital citizenship in our computer labs.", image: ASSETS.staff.mdSumsulArfin},
+  { id: "SIS-FAC-066", name: "Humayra Hasan", role: "Teacher", category: "Faculty & Teachers", department: "Early Years", email: "humayra.hasan@spectrumintlschool.com", qualifications: "B.Ed in Early Childhood", experience: "3+ Years", bio: "Builds a joyful, supportive foundation for young toddlers taking their first school steps.", image: ASSETS.staff.humayraHasan},
+  { id: "SIS-FAC-067", name: "Rahimul Abedin Foysal", role: "Co-Teacher", category: "Faculty & Teachers", department: "Primary Support", email: "rahimul.foysal@spectrumintlschool.com", qualifications: "B.Sc in Mathematics", experience: "3+ Years", bio: "Assists lead teachers with small-group mathematics remediation and task review.", image: ASSETS.staff.rahimulAbedinFoysal},
+  { id: "SIS-FAC-068", name: "Mohammad Mahfuzur Rahman", role: "Co-Teacher", category: "Faculty & Teachers", department: "Academic Support", email: "mahfuzur.rahman@spectrumintlschool.com", qualifications: "BA in English", experience: "3+ Years", bio: "Supports classroom literacy stations, reading remediation, and homework clinics.", image: ASSETS.staff.mohammadMahfuzurRahman },
 
   // Instructors
-  { id: "SIS-FAC-069", name: "Habibur Rahman", role: "Instructor", category: "Instructors", department: "Robotics & STEM Labs", email: "habibur.stem@spectrumintlschool.com", qualifications: "Diploma in Electrical & Robotics Engineering", experience: "5+ Years", bio: "Maintains STEM lab equipment, sensor circuits, and assists student robotics teams.", image: ASSETS.people.teachersStaff },
-  { id: "SIS-FAC-070", name: "Muzahid Zaman", role: "Instructor", category: "Instructors", department: "ICT Lab Maintenance", email: "muzahid.ict@spectrumintlschool.com", qualifications: "Diploma in Information Technology", experience: "4+ Years", bio: "Maintains gigabit fiber workstations, audio-visual systems, and software readiness.", image: ASSETS.people.teachersStaff },
-  { id: "SIS-FAC-071", name: "Ummay Rabeya Si Ul Moon Shammi", role: "Instructor", category: "Instructors", department: "Montessori & Creative Activities", email: "shammi.montessori@spectrumintlschool.com", qualifications: "Certified Montessori Specialist", experience: "6+ Years", bio: "Instructs tactile motor activities, creative origami, and preschool enrichment.", image: ASSETS.people.faculty },
+  { id: "SIS-FAC-069", name: "Habibur Rahman", role: "Instructor", category: "Instructors", department: "Robotics & STEM Labs", email: "habibur.stem@spectrumintlschool.com", qualifications: "Diploma in Electrical & Robotics Engineering", experience: "5+ Years", bio: "Maintains STEM lab equipment, sensor circuits, and assists student robotics teams.", image: ASSETS.staff.habiburRahman},
+  { id: "SIS-FAC-070", name: "Muzahid Zaman", role: "Instructor", category: "Instructors", department: "ICT Lab Maintenance", email: "muzahid.ict@spectrumintlschool.com", qualifications: "Diploma in Information Technology", experience: "4+ Years", bio: "Maintains gigabit fiber workstations, audio-visual systems, and software readiness.", image: ASSETS.staff.muzahidZaman },
+  { id: "SIS-FAC-071", name: "Ummay Rabeya Si Ul Moon Shammi", role: "Instructor", category: "Instructors", department: "Montessori & Creative Activities", email: "shammi.montessori@spectrumintlschool.com", qualifications: "Certified Montessori Specialist", experience: "6+ Years", bio: "Instructs tactile motor activities, creative origami, and preschool enrichment.", image: ASSETS.staff.ummayShammi},
 ];
 
 // Specific Role Filters requested by user
@@ -452,7 +452,7 @@ export default function AcademicTeamPage() {
                     height={440}
                     radius={22}
                     className={
-                      teacher.image === ASSETS.people.vicePrincipal
+                      teacher.image === ASSETS.staff.sharminAkterEva || teacher.image === ASSETS.people.vicePrincipal
                         ? "shadow-2xl vice-principal-portrait-card group-hover:ring-2 group-hover:ring-[#BF5700]/70 transition-all"
                         : "shadow-2xl group-hover:ring-2 group-hover:ring-[#BF5700]/70 transition-all"
                     }
@@ -539,7 +539,7 @@ export default function AcademicTeamPage() {
                   src={selectedTeacher.image}
                   alt={selectedTeacher.name}
                   fill
-                  className="object-cover"
+                  className="object-contain p-1"
                 />
               </div>
 
