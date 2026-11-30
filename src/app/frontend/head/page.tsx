@@ -30,7 +30,7 @@ export default function AcademicHeadPage() {
                   src={ASSETS.people.vicePrincipal}
                   alt="Sharmin Akter Eva, Vice Principal & Academic Head"
                   fill
-                  className="object-cover"
+                  className="object-cover object-[center_18%]"
                 />
               </div>
               <div>

@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import PageBanner from "@/components/PageBanner";
+import ReflectiveCard from "@/components/ReflectiveCard";
 import { ASSETS } from "@/lib/assets";
 import { Calendar, Clock, MapPin, ArrowRight, Sparkles, Image as ImageIcon } from "lucide-react";
 
@@ -152,67 +153,86 @@ export default function EventsPage() {
           {/* Events Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {filteredEvents.map((event) => (
-              <div
+              <ReflectiveCard
                 key={event.id}
-                className="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-card-hover border border-gray-100 transition-all flex flex-col sm:flex-row group"
+                theme="light"
+                width="100%"
+                height="100%"
+                radius={24}
+                metalness={0.7}
+                roughness={0.35}
+                blurStrength={6}
+                shine={1.1}
+                glare={0.35}
+                style={{
+                  "--rc-base": "#ffffff",
+                  "--rc-pad": "0px",
+                } as React.CSSProperties}
+                className="w-full h-full shadow-md hover:shadow-xl transition-shadow event-reflective-card group"
               >
-                <div className="relative h-56 sm:h-auto sm:w-56 shrink-0 overflow-hidden bg-gray-900">
-                  <Image
-                    src={event.image}
-                    alt={event.title}
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute top-3 left-3 bg-[#BF5700] text-white text-[11px] font-bold px-3 py-1 rounded-lg shadow">
-                    {event.date}
+                <div className="w-full h-full flex flex-col sm:flex-row overflow-hidden rounded-[24px]">
+                  {/* Event Image & Badges */}
+                  <div className="relative h-56 sm:h-auto sm:w-56 shrink-0 overflow-hidden bg-gray-900">
+                    <Image
+                      src={event.image}
+                      alt={event.title}
+                      fill
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute top-3 left-3 bg-[#BF5700] text-white text-[11px] font-bold px-3 py-1 rounded-lg shadow z-10">
+                      {event.date}
+                    </div>
+                    <div className="absolute bottom-3 left-3 bg-black/70 backdrop-blur-sm text-white text-[10px] font-semibold px-2.5 py-0.5 rounded z-10">
+                      {event.category}
+                    </div>
                   </div>
-                  <div className="absolute bottom-3 left-3 bg-black/70 backdrop-blur-sm text-white text-[10px] font-semibold px-2.5 py-0.5 rounded">
-                    {event.category}
-                  </div>
-                </div>
 
-                <div className="p-6 flex flex-col justify-between flex-1">
-                  <div>
-                    <div className="flex flex-col gap-1 text-[11px] text-gray-500 mb-2">
-                      <span className="flex items-center gap-1.5">
-                        <Clock className="w-3.5 h-3.5 text-[#BF5700]" />
-                        {event.time}
-                      </span>
-                      <span className="flex items-center gap-1.5">
-                        <MapPin className="w-3.5 h-3.5 text-[#BF5700]" />
-                        {event.location}
-                      </span>
+                  {/* Event Details */}
+                  <div className="p-6 flex flex-col justify-between flex-1 min-w-0">
+                    <div>
+                      <div className="flex flex-col gap-1 text-[11px] text-gray-500 mb-2">
+                        <span className="flex items-center gap-1.5 font-medium text-gray-600">
+                          <Clock className="w-3.5 h-3.5 text-[#BF5700] shrink-0" />
+                          <span>{event.time}</span>
+                        </span>
+                        <span className="flex items-center gap-1.5 font-medium text-gray-600">
+                          <MapPin className="w-3.5 h-3.5 text-[#BF5700] shrink-0" />
+                          <span className="truncate" title={event.location}>{event.location}</span>
+                        </span>
+                      </div>
+
+                      <h3 className="text-base font-bold text-[#171E45] group-hover:text-[#BF5700] transition-colors leading-snug line-clamp-2">
+                        <Link href={`/frontend/events/${event.id}`} className="hover:underline">
+                          {event.title}
+                        </Link>
+                      </h3>
+
+                      <p className="text-xs text-gray-600 mt-2 line-clamp-2 leading-relaxed">
+                        {event.excerpt}
+                      </p>
                     </div>
 
-                    <h3 className="text-base font-bold text-[#171E45] group-hover:text-[#BF5700] transition-colors leading-snug">
-                      <Link href={`/frontend/events/${event.id}`}>{event.title}</Link>
-                    </h3>
+                    <div className="pt-4 mt-4 border-t border-gray-100 flex items-center justify-between gap-3">
+                      <Link
+                        href={`/frontend/events/${event.id}`}
+                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#BF5700] hover:text-[#92278F] transition-colors relative z-10"
+                      >
+                        <span>Full Event Details</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </Link>
 
-                    <p className="text-xs text-gray-600 mt-2 line-clamp-2 leading-relaxed">
-                      {event.excerpt}
-                    </p>
-                  </div>
-
-                  <div className="pt-4 mt-4 border-t border-gray-100 flex items-center justify-between gap-3">
-                    <Link
-                      href={`/frontend/events/${event.id}`}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#BF5700] hover:text-[#92278F] transition-colors"
-                    >
-                      <span>Full Event Details</span>
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </Link>
-
-                    <Link
-                      href={`/frontend/photo-gallery?album=${event.albumId}`}
-                      className="inline-flex items-center gap-1 text-[11px] font-semibold text-gray-500 hover:text-[#92278F] transition-colors"
-                      title="View Event Photos"
-                    >
-                      <ImageIcon className="w-3.5 h-3.5 text-purple-600" />
-                      <span>View Gallery</span>
-                    </Link>
+                      <Link
+                        href={`/frontend/photo-gallery?album=${event.albumId}`}
+                        className="inline-flex items-center gap-1 text-[11px] font-semibold text-gray-500 hover:text-[#92278F] transition-colors relative z-10"
+                        title="View Event Photos"
+                      >
+                        <ImageIcon className="w-3.5 h-3.5 text-purple-600" />
+                        <span>View Gallery</span>
+                      </Link>
+                    </div>
                   </div>
                 </div>
-              </div>
+              </ReflectiveCard>
             ))}
           </div>
 

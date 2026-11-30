@@ -115,6 +115,25 @@
   object-position: center 18%;
 }
 
+.reflective-card.event-reflective-card {
+  width: 100%;
+  height: 100%;
+  user-select: auto;
+  -webkit-user-select: auto;
+}
+
+.reflective-card.event-reflective-card .reflective-card__body {
+  height: 100%;
+  background: var(--rc-base, #ffffff);
+}
+
+.reflective-card.event-reflective-card .reflective-card__content {
+  height: 100%;
+  padding: 0;
+  user-select: auto;
+  -webkit-user-select: auto;
+}
+
 .ceo-portrait-frame {
   overflow: visible;
 }

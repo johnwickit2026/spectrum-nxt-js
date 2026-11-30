@@ -3,11 +3,29 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ChevronDown, Menu, X, ArrowRight, ExternalLink } from "lucide-react";
+import { ChevronDown, ChevronRight, Menu, X, ArrowRight, ExternalLink } from "lucide-react";
+
+interface SubNavItem {
+  label: string;
+  href?: string;
+  isExternal?: boolean;
+  children?: {
+    label: string;
+    href: string;
+    isExternal?: boolean;
+  }[];
+}
+
+interface NavGroup {
+  name: string;
+  href?: string;
+  dropdown?: SubNavItem[];
+}
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
+  const [activeFlyout, setActiveFlyout] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -18,7 +36,7 @@ export default function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const navGroups = [
+  const navGroups: NavGroup[] = [
     { name: "Home", href: "/" },
     {
       name: "About Us",
@@ -58,13 +76,28 @@ export default function Header() {
         { label: "Campus Facilities & Infrastructure", href: "/frontend/campus-facilities" },
         { label: "Academic Curriculum", href: "/frontend/curriculum" },
         { label: "Modern Library", href: "/frontend/library" },
-        { label: "Lab Facilities: Science Lab", href: "/frontend/science-lab" },
-        { label: "Lab Facilities: Computer Lab", href: "/frontend/computer-lab" },
-        { label: "Club Facilities: Overview & Hub", href: "/frontend/club-facilities" },
-        { label: "Club Facilities: Sports Club", href: "/frontend/sports-club" },
-        { label: "Club Facilities: Language Club", href: "/frontend/language-club" },
-        { label: "ECA: Study Tours", href: "/frontend/study-tour" },
-        { label: "ECA: Field Trips", href: "/frontend/field-trip" },
+        {
+          label: "Lab Facilities",
+          children: [
+            { label: "Science Lab", href: "/frontend/science-lab" },
+            { label: "ICT Facility", href: "/frontend/computer-lab" },
+          ],
+        },
+        {
+          label: "Club Facilities",
+          children: [
+            { label: "Overview & Hub", href: "/frontend/club-facilities" },
+            { label: "Sports Club", href: "/frontend/sports-club" },
+            { label: "Language Club", href: "/frontend/language-club" },
+          ],
+        },
+        {
+          label: "ECA Facilities",
+          children: [
+            { label: "Study Tours", href: "/frontend/study-tour" },
+            { label: "Field Trips", href: "/frontend/field-trip" },
+          ],
+        },
       ],
     },
     {
@@ -145,7 +178,7 @@ export default function Header() {
               return (
                 <Link
                   key={group.name}
-                  href={group.href}
+                  href={group.href || "/"}
                   className="px-3 py-2 text-sm font-semibold text-gray-700 hover:text-[#FC800A] transition-colors rounded-md"
                 >
                   {group.name}
@@ -158,7 +191,10 @@ export default function Header() {
                 key={group.name}
                 className="relative group"
                 onMouseEnter={() => setActiveDropdown(group.name)}
-                onMouseLeave={() => setActiveDropdown(null)}
+                onMouseLeave={() => {
+                  setActiveDropdown(null);
+                  setActiveFlyout(null);
+                }}
               >
                 <button
                   type="button"
@@ -170,13 +206,76 @@ export default function Header() {
 
                 {/* Dropdown Menu */}
                 <div
-                  className={`absolute left-0 top-full pt-2 w-64 transition-all duration-200 ${activeDropdown === group.name
+                  className={`absolute left-0 top-full pt-2 w-64 transition-all duration-200 ${
+                    activeDropdown === group.name
                       ? "opacity-100 visible translate-y-0"
                       : "opacity-0 invisible translate-y-1 pointer-events-none"
-                    }`}
+                  }`}
                 >
-                  <div className="bg-white rounded-xl shadow-xl border border-gray-100 p-2 max-h-[80vh] overflow-y-auto">
+                  <div
+                    className={`bg-white rounded-xl shadow-xl border border-gray-100 p-2 ${
+                      group.dropdown.some((item) => Boolean(item.children && item.children.length > 0))
+                        ? "overflow-visible"
+                        : "max-h-[80vh] overflow-y-auto"
+                    }`}
+                  >
                     {group.dropdown.map((subItem) => {
+                      if (subItem.children && subItem.children.length > 0) {
+                        const isFlyoutOpen = activeFlyout === subItem.label;
+                        return (
+                          <div
+                            key={subItem.label}
+                            className="relative group/sub"
+                            onMouseEnter={() => setActiveFlyout(subItem.label)}
+                            onMouseLeave={() => setActiveFlyout(null)}
+                          >
+                            <button
+                              type="button"
+                              aria-haspopup="true"
+                              aria-expanded={isFlyoutOpen}
+                              className="w-full flex items-center justify-between px-3 py-2 text-xs font-medium text-gray-700 hover:bg-orange-50 hover:text-[#BF5700] rounded-lg transition-colors text-left group-hover/sub:bg-orange-50 group-hover/sub:text-[#BF5700]"
+                            >
+                              <span>{subItem.label}</span>
+                              <ChevronRight className="w-3.5 h-3.5 text-gray-400 group-hover/sub:text-[#BF5700] transition-transform group-hover/sub:translate-x-0.5" />
+                            </button>
+
+                            {/* Flyout Menu */}
+                            <div
+                              className={`absolute left-full top-0 pl-1.5 -ml-1 w-56 z-50 transition-all duration-150 ${
+                                isFlyoutOpen
+                                  ? "opacity-100 visible translate-x-0 pointer-events-auto"
+                                  : "opacity-0 invisible -translate-x-1 pointer-events-none group-hover/sub:opacity-100 group-hover/sub:visible group-hover/sub:translate-x-0 group-hover/sub:pointer-events-auto"
+                              }`}
+                            >
+                              <div className="bg-white rounded-xl shadow-2xl border border-gray-100 p-2">
+                                {subItem.children.map((child) =>
+                                  child.isExternal ? (
+                                    <a
+                                      key={child.label}
+                                      href={child.href}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      className="flex items-center justify-between px-3 py-2 text-xs font-medium text-gray-700 hover:bg-orange-50 hover:text-[#BF5700] rounded-lg transition-colors group/item"
+                                    >
+                                      <span>{child.label}</span>
+                                      <ExternalLink className="w-3 h-3 text-gray-400 group-hover/item:text-[#BF5700]" />
+                                    </a>
+                                  ) : (
+                                    <Link
+                                      key={child.label}
+                                      href={child.href}
+                                      className="block px-3 py-2 text-xs font-medium text-gray-700 hover:bg-orange-50 hover:text-[#BF5700] rounded-lg transition-colors"
+                                    >
+                                      {child.label}
+                                    </Link>
+                                  )
+                                )}
+                              </div>
+                            </div>
+                          </div>
+                        );
+                      }
+
                       if (subItem.isExternal) {
                         return (
                           <a
@@ -194,7 +293,7 @@ export default function Header() {
                       return (
                         <Link
                           key={subItem.label}
-                          href={subItem.href}
+                          href={subItem.href!}
                           className="block px-3 py-2 text-xs font-medium text-gray-700 hover:bg-orange-50 hover:text-[#BF5700] rounded-lg transition-colors"
                         >
                           {subItem.label}
@@ -242,8 +341,45 @@ export default function Header() {
                       <ChevronDown className="w-4 h-4 text-gray-500 group-open:rotate-180 transition-transform" />
                     </summary>
                     <div className="pl-4 py-2 space-y-2 bg-gray-50/70 rounded-lg mt-1">
-                      {group.dropdown.map((subItem) =>
-                        subItem.isExternal ? (
+                      {group.dropdown.map((subItem) => {
+                        if (subItem.children && subItem.children.length > 0) {
+                          return (
+                            <div key={subItem.label} className="py-1">
+                              <div className="flex items-center gap-1.5 px-1 py-1 text-xs font-bold uppercase tracking-wider text-gray-500">
+                                <span>{subItem.label}</span>
+                                <ChevronRight className="w-3 h-3 text-[#BF5700]" />
+                              </div>
+                              <div className="pl-3 mt-1 space-y-1.5 border-l-2 border-orange-200 ml-1.5">
+                                {subItem.children.map((child) =>
+                                  child.isExternal ? (
+                                    <a
+                                      key={child.label}
+                                      href={child.href}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      onClick={() => setMobileMenuOpen(false)}
+                                      className="flex items-center justify-between py-1 text-sm text-gray-600 hover:text-[#BF5700]"
+                                    >
+                                      <span>{child.label}</span>
+                                      <ExternalLink className="w-3.5 h-3.5 text-gray-400" />
+                                    </a>
+                                  ) : (
+                                    <Link
+                                      key={child.label}
+                                      href={child.href}
+                                      onClick={() => setMobileMenuOpen(false)}
+                                      className="block py-1 text-sm text-gray-600 hover:text-[#BF5700]"
+                                    >
+                                      {child.label}
+                                    </Link>
+                                  )
+                                )}
+                              </div>
+                            </div>
+                          );
+                        }
+
+                        return subItem.isExternal ? (
                           <a
                             key={subItem.label}
                             href={subItem.href}
@@ -258,19 +394,19 @@ export default function Header() {
                         ) : (
                           <Link
                             key={subItem.label}
-                            href={subItem.href}
+                            href={subItem.href!}
                             onClick={() => setMobileMenuOpen(false)}
                             className="block py-1.5 text-sm text-gray-600 hover:text-[#BF5700]"
                           >
                             {subItem.label}
                           </Link>
-                        )
-                      )}
+                        );
+                      })}
                     </div>
                   </details>
                 ) : (
                   <Link
-                    href={group.href}
+                    href={group.href || "/"}
                     onClick={() => setMobileMenuOpen(false)}
                     className="block py-2 text-base font-semibold text-gray-800 hover:text-[#BF5700]"
                   >
