@@ -749,37 +749,40 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 gsap-stagger-grid">
-            {/* Event 1 */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 gsap-stagger-grid">
+            {/* Event 1: Science Fair */}
             <div className="gsap-card bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all border border-gray-100 flex flex-col justify-between">
               <div>
                 <div className="relative h-48 w-full">
                   <Image
-                    src={ASSETS.activities.bookFestival}
-                    alt="Book Festival"
+                    src={ASSETS.events.scienceFair}
+                    alt="SIS Annual Science Fair & Robotics Expo"
                     fill
                     className="object-cover"
                   />
                   <div className="absolute top-3 left-3 bg-[#BF5700] text-white text-xs font-bold px-3 py-1 rounded-lg shadow">
-                    Dec 05, 2026
+                    Dec 18, 2026
+                  </div>
+                  <div className="absolute bottom-3 left-3 bg-black/70 backdrop-blur-sm text-white text-[10px] font-semibold px-2 py-0.5 rounded">
+                    Science Fair
                   </div>
                 </div>
                 <div className="p-5">
                   <div className="flex items-center gap-2 text-xs text-gray-500 mb-2">
                     <Clock className="w-3.5 h-3.5 text-orange-500" />
-                    <span>09:00 AM – 03:00 PM</span>
+                    <span>09:00 AM – 04:00 PM</span>
                   </div>
-                  <h3 className="text-base font-bold text-[#171E45] hover:text-[#BF5700] transition-colors">
-                    Annual Book Festival & Reading Culture Week
+                  <h3 className="text-base font-bold text-[#171E45] hover:text-[#BF5700] transition-colors leading-snug">
+                    <Link href="/frontend/events/3">SIS Annual Science Fair & Robotics Expo</Link>
                   </h3>
                   <p className="text-xs text-gray-600 mt-2 line-clamp-2">
-                    A vibrant week dedicated to cultivating literary curiosity, student book stalls, and storytelling competitions.
+                    Showcase of ingenious science experiments, environmental models, and automated robotics prototypes.
                   </p>
                 </div>
               </div>
               <div className="p-5 pt-0">
                 <Link
-                  href="/frontend/events"
+                  href="/frontend/events/3"
                   className="text-xs font-bold text-[#BF5700] hover:text-[#92278F] flex items-center gap-1"
                 >
                   <span>Event Details</span>
@@ -788,36 +791,39 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Event 2 */}
+            {/* Event 2: Pitha Utshob */}
             <div className="gsap-card bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all border border-gray-100 flex flex-col justify-between">
               <div>
                 <div className="relative h-48 w-full">
                   <Image
-                    src={ASSETS.activities.orientation}
-                    alt="Orientation Program"
+                    src={ASSETS.events.pithaUtshob}
+                    alt="Traditional Pitha Utshob & Heritage Celebration"
                     fill
                     className="object-cover"
                   />
                   <div className="absolute top-3 left-3 bg-[#92278F] text-white text-xs font-bold px-3 py-1 rounded-lg shadow">
-                    Nov 28, 2026
+                    Jan 14, 2027
+                  </div>
+                  <div className="absolute bottom-3 left-3 bg-black/70 backdrop-blur-sm text-white text-[10px] font-semibold px-2 py-0.5 rounded">
+                    Pitha Utshob
                   </div>
                 </div>
                 <div className="p-5">
                   <div className="flex items-center gap-2 text-xs text-gray-500 mb-2">
                     <Clock className="w-3.5 h-3.5 text-purple-500" />
-                    <span>10:00 AM – 01:00 PM</span>
+                    <span>10:00 AM – 03:30 PM</span>
                   </div>
-                  <h3 className="text-base font-bold text-[#171E45] hover:text-[#92278F] transition-colors">
-                    Parent-Teacher Orientation Program 2026
+                  <h3 className="text-base font-bold text-[#171E45] hover:text-[#92278F] transition-colors leading-snug">
+                    <Link href="/frontend/events/4">Traditional Pitha Utshob & Heritage Celebration</Link>
                   </h3>
                   <p className="text-xs text-gray-600 mt-2 line-clamp-2">
-                    Interactive dialogue between faculty and parents to align on curriculum milestones and pastoral care.
+                    Festive celebration of Bengali winter culinary traditions, artisanal pitha making, and community bonding.
                   </p>
                 </div>
               </div>
               <div className="p-5 pt-0">
                 <Link
-                  href="/frontend/events"
+                  href="/frontend/events/4"
                   className="text-xs font-bold text-[#92278F] hover:text-[#BF5700] flex items-center gap-1"
                 >
                   <span>Event Details</span>
@@ -826,18 +832,62 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Event 3 */}
+            {/* Event 3: Book Festival */}
             <div className="gsap-card bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all border border-gray-100 flex flex-col justify-between">
               <div>
                 <div className="relative h-48 w-full">
                   <Image
-                    src={ASSETS.activities.hifzDepartment}
-                    alt="Hifzul Quran Recitation"
+                    src={ASSETS.events.bookFestival}
+                    alt="Annual Book Festival & Reading Culture Week"
+                    fill
+                    className="object-cover"
+                  />
+                  <div className="absolute top-3 left-3 bg-[#BF5700] text-white text-xs font-bold px-3 py-1 rounded-lg shadow">
+                    Dec 05, 2026
+                  </div>
+                  <div className="absolute bottom-3 left-3 bg-black/70 backdrop-blur-sm text-white text-[10px] font-semibold px-2 py-0.5 rounded">
+                    Book Festival
+                  </div>
+                </div>
+                <div className="p-5">
+                  <div className="flex items-center gap-2 text-xs text-gray-500 mb-2">
+                    <Clock className="w-3.5 h-3.5 text-orange-500" />
+                    <span>09:00 AM – 03:00 PM</span>
+                  </div>
+                  <h3 className="text-base font-bold text-[#171E45] hover:text-[#BF5700] transition-colors leading-snug">
+                    <Link href="/frontend/events/6">Annual Book Festival & Reading Culture Week</Link>
+                  </h3>
+                  <p className="text-xs text-gray-600 mt-2 line-clamp-2">
+                    A vibrant week dedicated to cultivating literary curiosity, student book stalls, and storytelling.
+                  </p>
+                </div>
+              </div>
+              <div className="p-5 pt-0">
+                <Link
+                  href="/frontend/events/6"
+                  className="text-xs font-bold text-[#BF5700] hover:text-[#92278F] flex items-center gap-1"
+                >
+                  <span>Event Details</span>
+                  <ArrowRight className="w-3 h-3" />
+                </Link>
+              </div>
+            </div>
+
+            {/* Event 4: Girls Hifz Quran Recitation */}
+            <div className="gsap-card bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all border border-gray-100 flex flex-col justify-between">
+              <div>
+                <div className="relative h-48 w-full">
+                  <Image
+                    src={ASSETS.events.quranRecitation}
+                    alt="Girls Hifz Department Quran Recitation Celebration"
                     fill
                     className="object-cover"
                   />
                   <div className="absolute top-3 left-3 bg-[#8AB326] text-white text-xs font-bold px-3 py-1 rounded-lg shadow">
                     Dec 15, 2026
+                  </div>
+                  <div className="absolute bottom-3 left-3 bg-black/70 backdrop-blur-sm text-white text-[10px] font-semibold px-2 py-0.5 rounded">
+                    Hifz & Tajweed
                   </div>
                 </div>
                 <div className="p-5">
@@ -845,8 +895,8 @@ export default function HomePage() {
                     <Clock className="w-3.5 h-3.5 text-green-600" />
                     <span>09:30 AM – 12:30 PM</span>
                   </div>
-                  <h3 className="text-base font-bold text-[#171E45] hover:text-green-700 transition-colors">
-                    Girls Hifz Department Quran Recitation Celebration
+                  <h3 className="text-base font-bold text-[#171E45] hover:text-green-700 transition-colors leading-snug">
+                    <Link href="/frontend/events/8">Girls Hifz Quran Recitation Celebration</Link>
                   </h3>
                   <p className="text-xs text-gray-600 mt-2 line-clamp-2">
                     Honoring our young Hifz students for exemplary dedication to Quran memorization and melodic Tajweed.
@@ -855,7 +905,7 @@ export default function HomePage() {
               </div>
               <div className="p-5 pt-0">
                 <Link
-                  href="/frontend/events"
+                  href="/frontend/events/8"
                   className="text-xs font-bold text-[#8AB326] hover:text-[#BF5700] flex items-center gap-1"
                 >
                   <span>Event Details</span>

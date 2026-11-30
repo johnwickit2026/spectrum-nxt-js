@@ -126,8 +126,11 @@ export async function fetchEvents(category?: string): Promise<EventItem[]> {
       gallery_album_id: 1,
       excerpt: "Annual English spelling bee test of vocabulary, linguistic precision, and phonics mastery across Junior and Senior divisions.",
       content: "Students compete across multiple rigorous rounds demonstrating vocabulary retention, phonetic root understanding, and rapid spelling skills before our panel of British Council certified judges.",
-      image_url: "/assets/IMG_9817.JPG.jpeg",
-      images: ["/assets/IMG_9817.JPG.jpeg", "/assets/IMG_9861.JPG.jpeg"],
+      image_url: "/assets/spectrum_school_event_photos/orientation_books_2023_3.jpg",
+      images: [
+        "/assets/spectrum_school_event_photos/orientation_books_2023_3.jpg",
+        "/assets/spectrum_school_event_photos/orientation_books_2023_1.jpg"
+      ],
       is_featured: 1
     },
     {
@@ -140,8 +143,11 @@ export async function fetchEvents(category?: string): Promise<EventItem[]> {
       gallery_album_id: 1,
       excerpt: "Prestige linguistic competition celebrating classical Arabic orthography, phonetics, and melodious Quranic pronunciation.",
       content: "Under the patronage of the Islamic Studies faculty, students demonstrate classical Arabic morphology, correct letter-articulation (Makharij), and vocabulary synthesis.",
-      image_url: "/assets/IMG_9469.JPG.jpeg",
-      images: ["/assets/IMG_9469.JPG.jpeg"],
+      image_url: "/assets/spectrum_school_event_photos/student_sabak_1.jpg",
+      images: [
+        "/assets/spectrum_school_event_photos/student_sabak_1.jpg",
+        "/assets/spectrum_school_event_photos/student_sabak_2.jpg"
+      ],
       is_featured: 1
     },
     {
@@ -154,8 +160,12 @@ export async function fetchEvents(category?: string): Promise<EventItem[]> {
       gallery_album_id: 3,
       excerpt: "Showcase of ingenious science experiments, environmental conservation models, and automated robotics prototypes built by students.",
       content: "Over 60 original student projects demonstrated scientific inquiry across Renewable Energy, Biomedical innovations, AI and smart robotics.",
-      image_url: "/assets/IMG_9437.JPG.jpeg",
-      images: ["/assets/IMG_9437.JPG.jpeg", "/assets/IMG_2236.JPG.jpeg"],
+      image_url: "/assets/spectrum_school_event_photos/science_fair_2022_1.jpg",
+      images: [
+        "/assets/spectrum_school_event_photos/science_fair_2022_1.jpg",
+        "/assets/spectrum_school_event_photos/science_fair_2022_2.jpg",
+        "/assets/spectrum_school_event_photos/science_fair_2022_3.jpg"
+      ],
       is_featured: 1
     },
     {
@@ -168,8 +178,13 @@ export async function fetchEvents(category?: string): Promise<EventItem[]> {
       gallery_album_id: 1,
       excerpt: "Festive celebration of Bengali winter culinary traditions, artisanal pitha making, and vibrant community bonding.",
       content: "Bringing families, educators, and children together in colorful festive stalls featuring over 30 authentic pitha varieties, cultural presentations, and appreciation of national heritage.",
-      image_url: "/assets/IMG_9828.JPG.jpeg",
-      images: ["/assets/IMG_9828.JPG.jpeg", "/assets/2.JPG.jpeg"],
+      image_url: "/assets/spectrum_school_event_photos/pitha_utshab_group_food_display.jpg",
+      images: [
+        "/assets/spectrum_school_event_photos/pitha_utshab_group_food_display.jpg",
+        "/assets/spectrum_school_event_photos/pitha_utshab_food_stall.jpg",
+        "/assets/spectrum_school_event_photos/pitha_utshab_traditional_sweets.jpg",
+        "/assets/spectrum_school_event_photos/pitha_utshab_students_and_visitors.jpg"
+      ],
       is_featured: 1
     },
     {
@@ -196,9 +211,13 @@ export async function fetchEvents(category?: string): Promise<EventItem[]> {
       gallery_album_id: 1,
       excerpt: "Honoring our young Hifz students for exemplary dedication to the preservation and melodious recitation of the Holy Quran.",
       content: "A solemn and inspirational morning where students celebrate milestone achievements in Quran memorization under the guidance of certified Qaris and Islamic scholars.",
-      image_url: "/assets/IMG_9469.JPG.jpeg",
-      images: ["/assets/IMG_9469.JPG.jpeg"],
-      is_featured: 0
+      image_url: "/assets/spectrum_school_event_photos/quran_sabak_1.jpg",
+      images: [
+        "/assets/spectrum_school_event_photos/quran_sabak_1.jpg",
+        "/assets/spectrum_school_event_photos/quran_sabak_2.jpg",
+        "/assets/spectrum_school_event_photos/student_sabak_1.jpg"
+      ],
+      is_featured: 1
     }
   ];
 }

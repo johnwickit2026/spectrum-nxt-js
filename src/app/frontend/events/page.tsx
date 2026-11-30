@@ -17,7 +17,7 @@ const allEvents = [
     time: "09:30 AM – 01:30 PM",
     location: "SIS Main Auditorium, Khadem Tower, Shantinagar",
     excerpt: "Annual English spelling bee test of vocabulary, linguistic precision, and phonics mastery across Junior and Senior divisions.",
-    image: ASSETS.activities.bookFestival,
+    image: ASSETS.events.spellingBee,
     albumId: 1
   },
   {
@@ -28,7 +28,7 @@ const allEvents = [
     time: "10:00 AM – 01:00 PM",
     location: "SIS Campus Hall, Shantinagar",
     excerpt: "Prestige linguistic competition celebrating classical Arabic orthography, phonetics, and melodious Quranic pronunciation.",
-    image: ASSETS.activities.hifzDepartment,
+    image: ASSETS.events.arabicTajweed,
     albumId: 1
   },
   {
@@ -39,7 +39,7 @@ const allEvents = [
     time: "09:00 AM – 04:00 PM",
     location: "SIS STEM Courtyard & Laboratories",
     excerpt: "Showcase of ingenious science experiments, environmental conservation models, and automated robotics prototypes built by students.",
-    image: ASSETS.facilities.scienceLab,
+    image: ASSETS.events.scienceFair,
     albumId: 3
   },
   {
@@ -50,7 +50,7 @@ const allEvents = [
     time: "10:00 AM – 03:30 PM",
     location: "Shantinagar Campus Grounds",
     excerpt: "Festive celebration of Bengali winter culinary traditions, artisanal pitha making, and vibrant community bonding.",
-    image: ASSETS.activities.orientation,
+    image: ASSETS.events.pithaUtshob,
     albumId: 1
   },
   {
@@ -61,7 +61,7 @@ const allEvents = [
     time: "08:30 AM – 04:30 PM",
     location: "National Stadium Grounds, Dhaka",
     excerpt: "The premier athletic celebration featuring inter-house sprint relays, high jump, karate exhibitions, and drill formations.",
-    image: ASSETS.facilities.sportsClub,
+    image: ASSETS.events.sports,
     albumId: 2
   },
   {
@@ -72,7 +72,7 @@ const allEvents = [
     time: "09:00 AM – 03:00 PM",
     location: "SIS Main Auditorium, Khadem Tower",
     excerpt: "A vibrant week dedicated to cultivating literary curiosity, student book stalls, and storytelling competitions.",
-    image: ASSETS.activities.bookFestival,
+    image: ASSETS.events.bookFestival,
     albumId: 1
   },
   {
@@ -83,7 +83,7 @@ const allEvents = [
     time: "10:00 AM – 01:00 PM",
     location: "Auditorium & Conference Hall",
     excerpt: "Interactive dialogue between faculty and parents to align on curriculum milestones and pastoral care.",
-    image: ASSETS.activities.orientation,
+    image: ASSETS.events.orientation,
     albumId: 1
   },
   {
@@ -94,7 +94,7 @@ const allEvents = [
     time: "09:30 AM – 12:30 PM",
     location: "SIS Campus Hall",
     excerpt: "Honoring our young Hifz students for exemplary dedication to Quran memorization and melodic Tajweed.",
-    image: ASSETS.activities.hifzDepartment,
+    image: ASSETS.events.quranRecitation,
     albumId: 1
   }
 ];
@@ -115,7 +115,7 @@ export default function EventsPage() {
         badge="Campus Happenings"
         subtitle="Discover upcoming academic seminars, Spelling Bee championships, science fairs, Pitha Utshob, and sports leagues."
         breadcrumbs={[{ label: "Media & Publication", href: "/frontend/blogs" }, { label: "Events" }]}
-        bgImage={ASSETS.activities.orientation}
+        bgImage={ASSETS.events.scienceFair}
       />
 
       <div className="section-padding bg-gray-50 min-h-[70vh]">

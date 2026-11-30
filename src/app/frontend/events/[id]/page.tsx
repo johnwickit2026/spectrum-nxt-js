@@ -13,9 +13,9 @@ const allEvents = [
     date: "November 20, 2026",
     time: "09:30 AM – 01:30 PM",
     location: "SIS Main Auditorium, Khadem Tower, Shantinagar",
-    image: ASSETS.activities.bookFestival,
+    image: ASSETS.events.spellingBee,
     albumId: 1,
-    galleryImages: [ASSETS.activities.bookFestival, ASSETS.activities.orientation],
+    galleryImages: ASSETS.events.spellingBeeGallery,
     description: `
       Spectrum International School cordially invites all students and parents to our Annual Spelling Bee Championship 2026.
 
@@ -35,9 +35,9 @@ const allEvents = [
     date: "December 08, 2026",
     time: "10:00 AM – 01:00 PM",
     location: "SIS Campus Hall, Shantinagar",
-    image: ASSETS.activities.hifzDepartment,
+    image: ASSETS.events.arabicTajweed,
     albumId: 1,
-    galleryImages: [ASSETS.activities.hifzDepartment],
+    galleryImages: ASSETS.events.arabicTajweedGallery,
     description: `
       Celebrating classical Arabic orthography, correct Makharij articulation, and Quranic morphology across both Shantinagar and Aftabnagar campuses.
 
@@ -51,9 +51,9 @@ const allEvents = [
     date: "December 18, 2026",
     time: "09:00 AM – 04:00 PM",
     location: "SIS STEM Courtyard & Laboratories",
-    image: ASSETS.facilities.scienceLab,
+    image: ASSETS.events.scienceFair,
     albumId: 3,
-    galleryImages: [ASSETS.facilities.scienceLab, ASSETS.facilities.ictLab],
+    galleryImages: ASSETS.events.scienceFairGallery,
     description: `
       Our flagship STEM showcase featuring over 60 student-designed experiments, automated robotics prototypes, and renewable energy models.
 
@@ -67,9 +67,9 @@ const allEvents = [
     date: "January 14, 2027",
     time: "10:00 AM – 03:30 PM",
     location: "Shantinagar Campus Grounds",
-    image: ASSETS.activities.orientation,
+    image: ASSETS.events.pithaUtshob,
     albumId: 1,
-    galleryImages: [ASSETS.activities.orientation, ASSETS.academics.classroom2],
+    galleryImages: ASSETS.events.pithaUtshobGallery,
     description: `
       An immersive winter celebration of Bengali culinary heritage, traditional handicrafts, and colorful community bonding.
 
@@ -83,9 +83,9 @@ const allEvents = [
     date: "January 25, 2027",
     time: "08:30 AM – 04:30 PM",
     location: "National Stadium Grounds, Dhaka",
-    image: ASSETS.facilities.sportsClub,
+    image: ASSETS.events.sports,
     albumId: 2,
-    galleryImages: [ASSETS.facilities.sportsClub, ASSETS.activities.sports],
+    galleryImages: ASSETS.events.sportsGallery,
     description: `
       The pinnacle of athletic excellence at SIS! Inter-house competitions spanning 100m sprint relays, high jump, shot put, karate demonstrations, and ceremonial march-past.
     `,
@@ -97,9 +97,9 @@ const allEvents = [
     date: "December 05, 2026",
     time: "09:00 AM – 03:00 PM",
     location: "SIS Main Auditorium, Khadem Tower, Shantinagar",
-    image: ASSETS.activities.bookFestival,
+    image: ASSETS.events.bookFestival,
     albumId: 1,
-    galleryImages: [ASSETS.activities.bookFestival],
+    galleryImages: ASSETS.events.bookFestivalGallery,
     description: `
       Five days dedicated to fostering lifelong reading habits, author discussions, and creative book reviews.
     `,
@@ -111,9 +111,9 @@ const allEvents = [
     date: "November 28, 2026",
     time: "10:00 AM – 01:00 PM",
     location: "Auditorium & Conference Hall, Khadem Tower",
-    image: ASSETS.activities.orientation,
+    image: ASSETS.events.orientation,
     albumId: 1,
-    galleryImages: [ASSETS.activities.orientation],
+    galleryImages: ASSETS.events.orientationGallery,
     description: `
       Orientation for current and newly enrolled families to align on academic roadmaps, pastoral care guidelines, and assessment criteria.
     `,
@@ -125,9 +125,9 @@ const allEvents = [
     date: "December 15, 2026",
     time: "09:30 AM – 12:30 PM",
     location: "SIS Campus Hall, Khadem Tower",
-    image: ASSETS.activities.hifzDepartment,
+    image: ASSETS.events.quranRecitation,
     albumId: 1,
-    galleryImages: [ASSETS.activities.hifzDepartment],
+    galleryImages: ASSETS.events.quranRecitationGallery,
     description: `
       A solemn and joyful celebration honoring the milestones achieved by our young female Hifz students. Certified Qariyahs and Islamic scholars evaluate melodious Tajweed recitations and award graduation sanads.
     `,
